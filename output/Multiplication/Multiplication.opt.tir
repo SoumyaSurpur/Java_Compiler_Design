@@ -1,0 +1,28 @@
+{
+  "format": "javacc-optimized-ir",
+  "version": 2,
+  "classes": [
+    {
+      "name": "Multiplication",
+      "super": "",
+      "modifiers": ["public"],
+      "fields": [],
+      "methods": [
+        {
+          "name": "main",
+          "returnType": "void",
+          "modifiers": ["public", "static"],
+          "params": [{"name": "args", "type": "String[]"}],
+          "varTypes": {"a": "int", "args": "String[]", "b": "int", "prod": "int", "t0": "int"},
+          "code": [
+            {"op": "ASSIGN", "result": "a", "arg1": "12", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "ASSIGN", "result": "b", "arg1": "8", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "ASSIGN", "result": "prod", "arg1": "96", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "96", "arg2": "", "resultType": "", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "RETURN_VOID", "result": "", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

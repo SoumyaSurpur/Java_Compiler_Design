@@ -1,0 +1,19 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public Subtraction
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int a
+            |   `-- init: IntLiteral  50
+            |-- VarDecl  int b
+            |   `-- init: IntLiteral  18
+            |-- VarDecl  int diff
+            |   `-- init: BinaryExpr  -
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            `-- ExprStmt
+                `-- MethodCall  println
+                    |-- object: FieldAccess  .out
+                    |   `-- object: Identifier  System
+                    `-- arg: Identifier  diff

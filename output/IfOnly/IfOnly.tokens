@@ -1,0 +1,42 @@
+=== Token Stream for: samples\IfOnly.java ===
+[Line 1] SINGLE_LINE_COMMENT : // Sample 13: Simple if statement
+[Line 2] SINGLE_LINE_COMMENT : // Demonstrates: if(condition) { statements }
+[Line 3] PUBLIC : public
+[Line 3] CLASS : class
+[Line 3] IDENT : IfOnly
+[Line 3] LBRACE : {
+[Line 4] PUBLIC : public
+[Line 4] STATIC : static
+[Line 4] VOID : void
+[Line 4] IDENT : main
+[Line 4] LPAREN : (
+[Line 4] STRING_KW : String
+[Line 4] LBRACKET : [
+[Line 4] RBRACKET : ]
+[Line 4] IDENT : args
+[Line 4] RPAREN : )
+[Line 4] LBRACE : {
+[Line 5] INT : int
+[Line 5] IDENT : marks
+[Line 5] ASSIGN : =
+[Line 5] INTEGER : 85
+[Line 5] SEMI : ;
+[Line 6] IF : if
+[Line 6] LPAREN : (
+[Line 6] IDENT : marks
+[Line 6] GE : >=
+[Line 6] INTEGER : 40
+[Line 6] RPAREN : )
+[Line 6] LBRACE : {
+[Line 7] IDENT : System
+[Line 7] DOT : .
+[Line 7] IDENT : out
+[Line 7] DOT : .
+[Line 7] IDENT : println
+[Line 7] LPAREN : (
+[Line 7] STRING_LITERAL : "PASS"
+[Line 7] RPAREN : )
+[Line 7] SEMI : ;
+[Line 8] RBRACE : }
+[Line 9] RBRACE : }
+[Line 10] RBRACE : }

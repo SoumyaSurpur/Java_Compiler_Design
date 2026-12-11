@@ -1,0 +1,45 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\21_mixed_control_flow.java
+  Main Class  : MixedControlFlow
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 135 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 37 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 43 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 39 instructions
+                                  Optimization   : Constant Folding (1), Dead Code Eliminated (2)
+                                  Size Reduction : 9.3%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+POSITIVE
+1
+3
+1
+2
+FOR FINISHED
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/21_mixed_control_flow/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 21_mixed_control_flow.tokens
+  - AST Tree (ASCII)    : 21_mixed_control_flow.ast
+  - AST Tree (SVG image): 21_mixed_control_flow.ast.svg
+  - 53 BNF Conformance  : 21_mixed_control_flow.bnf
+  - Semantic Symbol Tbl : 21_mixed_control_flow.sem
+  - Three-Address Code  : 21_mixed_control_flow.ir
+  - Optimized TAC IR    : 21_mixed_control_flow.opt.ir
+  - Optimized IR for ASM: 21_mixed_control_flow.opt.tir
+  - Optimization Report : 21_mixed_control_flow.opt_report.txt
+  - JVM Binary Class    : MixedControlFlow.class
+  - Bytecode Disassembly: MixedControlFlow.bytecode
+  - Javap Output        : MixedControlFlow.javap
+  - Runtime Output      : 21_mixed_control_flow.output
+  - Combined Report     : 21_mixed_control_flow.combined.txt
+================================================================================

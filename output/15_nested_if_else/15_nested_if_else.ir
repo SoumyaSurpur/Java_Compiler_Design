@@ -1,0 +1,22 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class NestedIfElse
+
+  .method NestedIfElse.main : (String[] args) -> void
+    marks = 82
+    t0 = marks >= 40
+    iffalse t0 goto L0
+    t1 = marks >= 75
+    iffalse t1 goto L2
+    println "DISTINCTION"
+    goto L3
+L2:
+    println "PASS"
+L3:
+    goto L1
+L0:
+    println "FAIL"
+L1:
+    return
+  .end method
+.end class

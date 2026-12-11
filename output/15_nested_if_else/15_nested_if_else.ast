@@ -1,0 +1,35 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public NestedIfElse
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int marks
+            |   `-- init: IntLiteral  82
+            `-- IfStmt
+                |-- cond: BinaryExpr  >=
+                |   |-- left: Identifier  marks
+                |   `-- right: IntLiteral  40
+                |-- then: Block
+                |   `-- IfStmt
+                |       |-- cond: BinaryExpr  >=
+                |       |   |-- left: Identifier  marks
+                |       |   `-- right: IntLiteral  75
+                |       |-- then: Block
+                |       |   `-- ExprStmt
+                |       |       `-- MethodCall  println
+                |       |           |-- object: FieldAccess  .out
+                |       |           |   `-- object: Identifier  System
+                |       |           `-- arg: StringLiteral  "DISTINCTION"
+                |       `-- else: Block
+                |           `-- ExprStmt
+                |               `-- MethodCall  println
+                |                   |-- object: FieldAccess  .out
+                |                   |   `-- object: Identifier  System
+                |                   `-- arg: StringLiteral  "PASS"
+                `-- else: Block
+                    `-- ExprStmt
+                        `-- MethodCall  println
+                            |-- object: FieldAccess  .out
+                            |   `-- object: Identifier  System
+                            `-- arg: StringLiteral  "FAIL"

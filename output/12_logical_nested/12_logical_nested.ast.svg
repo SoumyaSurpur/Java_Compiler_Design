@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8177.9 1468" width="100%" height="100%" preserveAspectRatio="xMidYMin meet">
+<defs>
+  <style><![CDATA[
+    text { font-family: Consolas, 'Courier New', monospace; }
+    .doc-title { font-size: 22px; font-weight: bold; fill: #0f172a; }
+    .doc-sub   { font-size: 13px; fill: #475569; }
+    .title     { font-size: 14px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+    .detail    { font-size: 12px; fill: #334155; text-anchor: middle; }
+    .edge      { font-size: 10px; fill: #64748b; text-anchor: middle; }
+    .node      { stroke-width: 1.5; }
+    .node.root { fill: #1e293b; stroke: #0f172a; }
+    .node.root + text.title, .node.root + text.title + text.detail { fill: #ffffff; }
+    .node.decl { fill: #e0f2fe; stroke: #0284c7; }
+    .node.stmt { fill: #fef3c7; stroke: #d97706; }
+    .node.expr { fill: #dcfce7; stroke: #16a34a; }
+    .node.lit  { fill: #f1f5f9; stroke: #64748b; }
+    .link      { stroke: #94a3b8; stroke-width: 1.6; fill: none; }
+    .legend    { font-size: 12px; fill: #334155; }
+  ]]></style>
+</defs>
+<rect x="0" y="0" width="8177.9" height="1468" fill="#ffffff"/>
+<text class="doc-title" x="40" y="34">Abstract Syntax Tree</text>
+<text class="doc-sub" x="40" y="55">source: 12_logical_nested.java</text>
+<rect x="7677.9" y="24" width="14" height="14" rx="3" fill="#e0f2fe" stroke="#94a3b8"/>
+<text class="legend" x="7696.9" y="35">Declaration</text>
+<rect x="7797.9" y="24" width="14" height="14" rx="3" fill="#fef3c7" stroke="#94a3b8"/>
+<text class="legend" x="7816.9" y="35">Statement</text>
+<rect x="7917.9" y="24" width="14" height="14" rx="3" fill="#dcfce7" stroke="#94a3b8"/>
+<text class="legend" x="7936.9" y="35">Expression</text>
+<rect x="8037.9" y="24" width="14" height="14" rx="3" fill="#f1f5f9" stroke="#94a3b8"/>
+<text class="legend" x="8056.9" y="35">Literal / Name</text>
+  <path class="link" d="M 1815.73 138 V 159 H 1815.73 V 180"/>
+  <path class="link" d="M 1815.73 234 V 255 H 1815.73 V 276"/>
+  <path class="link" d="M 1815.73 330 V 351 H 70.85 V 372"/>
+  <path class="link" d="M 1815.73 330 V 351 H 3560.6 V 372"/>
+  <path class="link" d="M 3560.6 426 V 447 H 208.2 V 468"/>
+  <path class="link" d="M 208.2 522 V 543 H 208.2 V 564"/>
+  <path class="link" d="M 3560.6 426 V 447 H 341.2 V 468"/>
+  <path class="link" d="M 341.2 522 V 543 H 341.2 V 564"/>
+  <path class="link" d="M 3560.6 426 V 447 H 474.2 V 468"/>
+  <path class="link" d="M 474.2 522 V 543 H 474.2 V 564"/>
+  <path class="link" d="M 3560.6 426 V 447 H 615.3 V 468"/>
+  <path class="link" d="M 615.3 522 V 543 H 615.3 V 564"/>
+  <path class="link" d="M 3560.6 426 V 447 H 977.763 V 468"/>
+  <path class="link" d="M 977.763 522 V 543 H 826.95 V 564"/>
+  <path class="link" d="M 826.95 618 V 639 H 756.4 V 660"/>
+  <path class="link" d="M 826.95 618 V 639 H 897.5 V 660"/>
+  <path class="link" d="M 977.763 522 V 543 H 1128.58 V 564"/>
+  <path class="link" d="M 1128.58 618 V 639 H 1128.58 V 660"/>
+  <path class="link" d="M 1128.58 714 V 735 H 1128.58 V 756"/>
+  <path class="link" d="M 1128.58 810 V 831 H 1038.6 V 852"/>
+  <path class="link" d="M 1038.6 906 V 927 H 1038.6 V 948"/>
+  <path class="link" d="M 1128.58 810 V 831 H 1218.55 V 852"/>
+  <path class="link" d="M 3560.6 426 V 447 H 1560.7 V 468"/>
+  <path class="link" d="M 1560.7 522 V 543 H 1560.7 V 564"/>
+  <path class="link" d="M 1560.7 618 V 639 H 1390.4 V 660"/>
+  <path class="link" d="M 1390.4 714 V 735 H 1390.4 V 756"/>
+  <path class="link" d="M 1560.7 618 V 639 H 1731 V 660"/>
+  <path class="link" d="M 1731 714 V 735 H 1598 V 756"/>
+  <path class="link" d="M 1598 810 V 831 H 1531.5 V 852"/>
+  <path class="link" d="M 1598 810 V 831 H 1664.5 V 852"/>
+  <path class="link" d="M 1731 714 V 735 H 1864 V 756"/>
+  <path class="link" d="M 1864 810 V 831 H 1797.5 V 852"/>
+  <path class="link" d="M 1864 810 V 831 H 1930.5 V 852"/>
+  <path class="link" d="M 3560.6 426 V 447 H 2233.8 V 468"/>
+  <path class="link" d="M 2233.8 522 V 543 H 2233.8 V 564"/>
+  <path class="link" d="M 2233.8 618 V 639 H 2063.5 V 660"/>
+  <path class="link" d="M 2063.5 714 V 735 H 2063.5 V 756"/>
+  <path class="link" d="M 2233.8 618 V 639 H 2404.1 V 660"/>
+  <path class="link" d="M 2404.1 714 V 735 H 2271.1 V 756"/>
+  <path class="link" d="M 2271.1 810 V 831 H 2204.6 V 852"/>
+  <path class="link" d="M 2271.1 810 V 831 H 2337.6 V 852"/>
+  <path class="link" d="M 2404.1 714 V 735 H 2537.1 V 756"/>
+  <path class="link" d="M 2537.1 810 V 831 H 2470.6 V 852"/>
+  <path class="link" d="M 2537.1 810 V 831 H 2603.6 V 852"/>
+  <path class="link" d="M 3560.6 426 V 447 H 2840.4 V 468"/>
+  <path class="link" d="M 2840.4 522 V 543 H 2840.4 V 564"/>
+  <path class="link" d="M 2840.4 618 V 639 H 2736.6 V 660"/>
+  <path class="link" d="M 2736.6 714 V 735 H 2736.6 V 756"/>
+  <path class="link" d="M 2840.4 618 V 639 H 2944.2 V 660"/>
+  <path class="link" d="M 2944.2 714 V 735 H 2944.2 V 756"/>
+  <path class="link" d="M 2944.2 810 V 831 H 2877.7 V 852"/>
+  <path class="link" d="M 2944.2 810 V 831 H 3010.7 V 852"/>
+  <path class="link" d="M 3560.6 426 V 447 H 4178.31 V 468"/>
+  <path class="link" d="M 4178.31 522 V 543 H 3343.2 V 564"/>
+  <path class="link" d="M 3343.2 618 V 639 H 3210.2 V 660"/>
+  <path class="link" d="M 3210.2 714 V 735 H 3143.7 V 756"/>
+  <path class="link" d="M 3210.2 714 V 735 H 3276.7 V 756"/>
+  <path class="link" d="M 3343.2 618 V 639 H 3476.2 V 660"/>
+  <path class="link" d="M 3476.2 714 V 735 H 3409.7 V 756"/>
+  <path class="link" d="M 3476.2 714 V 735 H 3542.7 V 756"/>
+  <path class="link" d="M 4178.31 522 V 543 H 4066.98 V 564"/>
+  <path class="link" d="M 4066.98 618 V 639 H 3753.6 V 660"/>
+  <path class="link" d="M 3753.6 714 V 735 H 3753.6 V 756"/>
+  <path class="link" d="M 3753.6 810 V 831 H 3675.7 V 852"/>
+  <path class="link" d="M 3675.7 906 V 927 H 3675.7 V 948"/>
+  <path class="link" d="M 3753.6 810 V 831 H 3831.5 V 852"/>
+  <path class="link" d="M 4066.98 618 V 639 H 4380.36 V 660"/>
+  <path class="link" d="M 4380.36 714 V 735 H 4045.7 V 756"/>
+  <path class="link" d="M 4045.7 810 V 831 H 3979.2 V 852"/>
+  <path class="link" d="M 4045.7 810 V 831 H 4112.2 V 852"/>
+  <path class="link" d="M 4380.36 714 V 735 H 4345.52 V 756"/>
+  <path class="link" d="M 4345.52 810 V 831 H 4345.52 V 852"/>
+  <path class="link" d="M 4345.52 906 V 927 H 4345.52 V 948"/>
+  <path class="link" d="M 4345.52 1002 V 1023 H 4245.2 V 1044"/>
+  <path class="link" d="M 4245.2 1098 V 1119 H 4245.2 V 1140"/>
+  <path class="link" d="M 4345.52 1002 V 1023 H 4445.85 V 1044"/>
+  <path class="link" d="M 4380.36 714 V 735 H 4715.02 V 756"/>
+  <path class="link" d="M 4715.02 810 V 831 H 4715.02 V 852"/>
+  <path class="link" d="M 4715.02 906 V 927 H 4715.02 V 948"/>
+  <path class="link" d="M 4715.02 1002 V 1023 H 4638.4 V 1044"/>
+  <path class="link" d="M 4638.4 1098 V 1119 H 4638.4 V 1140"/>
+  <path class="link" d="M 4715.02 1002 V 1023 H 4791.65 V 1044"/>
+  <path class="link" d="M 4178.31 522 V 543 H 5013.42 V 564"/>
+  <path class="link" d="M 5013.42 618 V 639 H 5013.42 V 660"/>
+  <path class="link" d="M 5013.42 714 V 735 H 5013.42 V 756"/>
+  <path class="link" d="M 5013.42 810 V 831 H 4936.8 V 852"/>
+  <path class="link" d="M 4936.8 906 V 927 H 4936.8 V 948"/>
+  <path class="link" d="M 5013.42 810 V 831 H 5090.05 V 852"/>
+  <path class="link" d="M 3560.6 426 V 447 H 5698.76 V 468"/>
+  <path class="link" d="M 5698.76 522 V 543 H 5301.7 V 564"/>
+  <path class="link" d="M 5301.7 618 V 639 H 5235.2 V 660"/>
+  <path class="link" d="M 5301.7 618 V 639 H 5368.2 V 660"/>
+  <path class="link" d="M 5698.76 522 V 543 H 6095.81 V 564"/>
+  <path class="link" d="M 6095.81 618 V 639 H 5851.92 V 660"/>
+  <path class="link" d="M 5851.92 714 V 735 H 5567.7 V 756"/>
+  <path class="link" d="M 5567.7 810 V 831 H 5501.2 V 852"/>
+  <path class="link" d="M 5567.7 810 V 831 H 5634.2 V 852"/>
+  <path class="link" d="M 5851.92 714 V 735 H 5843.82 V 756"/>
+  <path class="link" d="M 5843.82 810 V 831 H 5843.82 V 852"/>
+  <path class="link" d="M 5843.82 906 V 927 H 5843.82 V 948"/>
+  <path class="link" d="M 5843.82 1002 V 1023 H 5767.2 V 1044"/>
+  <path class="link" d="M 5767.2 1098 V 1119 H 5767.2 V 1140"/>
+  <path class="link" d="M 5843.82 1002 V 1023 H 5920.45 V 1044"/>
+  <path class="link" d="M 5851.92 714 V 735 H 6136.15 V 756"/>
+  <path class="link" d="M 6136.15 810 V 831 H 6136.15 V 852"/>
+  <path class="link" d="M 6136.15 906 V 927 H 6136.15 V 948"/>
+  <path class="link" d="M 6136.15 1002 V 1023 H 6065.6 V 1044"/>
+  <path class="link" d="M 6065.6 1098 V 1119 H 6065.6 V 1140"/>
+  <path class="link" d="M 6136.15 1002 V 1023 H 6206.7 V 1044"/>
+  <path class="link" d="M 6095.81 618 V 639 H 6339.7 V 660"/>
+  <path class="link" d="M 6339.7 714 V 735 H 6339.7 V 756"/>
+  <path class="link" d="M 6339.7 810 V 831 H 6339.7 V 852"/>
+  <path class="link" d="M 3560.6 426 V 447 H 6913 V 468"/>
+  <path class="link" d="M 6913 522 V 543 H 6472.7 V 564"/>
+  <path class="link" d="M 6472.7 618 V 639 H 6472.7 V 660"/>
+  <path class="link" d="M 6913 522 V 543 H 6672.2 V 564"/>
+  <path class="link" d="M 6672.2 618 V 639 H 6605.7 V 660"/>
+  <path class="link" d="M 6672.2 618 V 639 H 6738.7 V 660"/>
+  <path class="link" d="M 6913 522 V 543 H 6871.7 V 564"/>
+  <path class="link" d="M 6871.7 618 V 639 H 6871.7 V 660"/>
+  <path class="link" d="M 6913 522 V 543 H 7353.31 V 564"/>
+  <path class="link" d="M 7353.31 618 V 639 H 7353.31 V 660"/>
+  <path class="link" d="M 7353.31 714 V 735 H 7071.2 V 756"/>
+  <path class="link" d="M 7071.2 810 V 831 H 7004.7 V 852"/>
+  <path class="link" d="M 7071.2 810 V 831 H 7137.7 V 852"/>
+  <path class="link" d="M 7353.31 714 V 735 H 7635.41 V 756"/>
+  <path class="link" d="M 7635.41 810 V 831 H 7635.41 V 852"/>
+  <path class="link" d="M 7635.41 906 V 927 H 7337.2 V 948"/>
+  <path class="link" d="M 7337.2 1002 V 1023 H 7270.7 V 1044"/>
+  <path class="link" d="M 7337.2 1002 V 1023 H 7403.7 V 1044"/>
+  <path class="link" d="M 7635.41 906 V 927 H 7618.05 V 948"/>
+  <path class="link" d="M 7618.05 1002 V 1023 H 7618.05 V 1044"/>
+  <path class="link" d="M 7618.05 1098 V 1119 H 7618.05 V 1140"/>
+  <path class="link" d="M 7618.05 1194 V 1215 H 7536.7 V 1236"/>
+  <path class="link" d="M 7536.7 1290 V 1311 H 7536.7 V 1332"/>
+  <path class="link" d="M 7618.05 1194 V 1215 H 7699.4 V 1236"/>
+  <path class="link" d="M 7635.41 906 V 927 H 7933.62 V 948"/>
+  <path class="link" d="M 7933.62 1002 V 1023 H 7933.62 V 1044"/>
+  <path class="link" d="M 7933.62 1098 V 1119 H 7933.62 V 1140"/>
+  <path class="link" d="M 7933.62 1194 V 1215 H 7854 V 1236"/>
+  <path class="link" d="M 7854 1290 V 1311 H 7854 V 1332"/>
+  <path class="link" d="M 7933.62 1194 V 1215 H 8013.25 V 1236"/>
+  <rect class="node root" x="1772.73" y="84" width="86" height="54" rx="9"/>
+  <text class="title" x="1815.73" y="106">Program</text>
+  <text class="detail" x="1815.73" y="124">1 class</text>
+  <rect class="node decl" x="1732.73" y="180" width="166" height="54" rx="9"/>
+  <text class="title" x="1815.73" y="202">ClassDecl</text>
+  <text class="detail" x="1815.73" y="220">public LogicalNested</text>
+  <text class="edge" x="1815.73" y="173">class</text>
+  <rect class="node decl" x="1670.63" y="276" width="290.2" height="54" rx="9"/>
+  <text class="title" x="1815.73" y="298">MethodDecl</text>
+  <text class="detail" x="1815.73" y="316">public static void main(String[] args)</text>
+  <text class="edge" x="1815.73" y="269">method</text>
+  <rect class="node decl" x="12" y="372" width="117.7" height="54" rx="9"/>
+  <text class="title" x="70.85" y="394">Param</text>
+  <text class="detail" x="70.85" y="412">String[] args</text>
+  <text class="edge" x="70.85" y="365">param</text>
+  <rect class="node stmt" x="3517.6" y="372" width="86" height="54" rx="9"/>
+  <text class="title" x="3560.6" y="404">Block</text>
+  <text class="edge" x="3560.6" y="365">body</text>
+  <rect class="node stmt" x="165.2" y="468" width="86" height="54" rx="9"/>
+  <text class="title" x="208.2" y="490">VarDecl</text>
+  <text class="detail" x="208.2" y="508">int a</text>
+  <rect class="node lit" x="153.7" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="208.2" y="586">IntLiteral</text>
+  <text class="detail" x="208.2" y="604">10</text>
+  <text class="edge" x="208.2" y="557">init</text>
+  <rect class="node stmt" x="298.2" y="468" width="86" height="54" rx="9"/>
+  <text class="title" x="341.2" y="490">VarDecl</text>
+  <text class="detail" x="341.2" y="508">int b</text>
+  <rect class="node lit" x="286.7" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="341.2" y="586">IntLiteral</text>
+  <text class="detail" x="341.2" y="604">5</text>
+  <text class="edge" x="341.2" y="557">init</text>
+  <rect class="node stmt" x="431.2" y="468" width="86" height="54" rx="9"/>
+  <text class="title" x="474.2" y="490">VarDecl</text>
+  <text class="detail" x="474.2" y="508">int i</text>
+  <rect class="node lit" x="419.7" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="474.2" y="586">IntLiteral</text>
+  <text class="detail" x="474.2" y="604">0</text>
+  <text class="edge" x="474.2" y="557">init</text>
+  <rect class="node stmt" x="563.35" y="468" width="103.9" height="54" rx="9"/>
+  <text class="title" x="615.3" y="490">VarDecl</text>
+  <text class="detail" x="615.3" y="508">float score</text>
+  <rect class="node lit" x="552.7" y="564" width="125.2" height="54" rx="9"/>
+  <text class="title" x="615.3" y="586">FloatLiteral</text>
+  <text class="detail" x="615.3" y="604">2.5</text>
+  <text class="edge" x="615.3" y="557">init</text>
+  <rect class="node stmt" x="934.763" y="468" width="86" height="54" rx="9"/>
+  <text class="title" x="977.763" y="500">IfStmt</text>
+  <rect class="node expr" x="772.45" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="826.95" y="586">BinaryExpr</text>
+  <text class="detail" x="826.95" y="604">&gt;</text>
+  <text class="edge" x="826.95" y="557">cond</text>
+  <rect class="node lit" x="701.9" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="756.4" y="682">Identifier</text>
+  <text class="detail" x="756.4" y="700">score</text>
+  <text class="edge" x="756.4" y="653">left</text>
+  <rect class="node lit" x="834.9" y="660" width="125.2" height="54" rx="9"/>
+  <text class="title" x="897.5" y="682">FloatLiteral</text>
+  <text class="detail" x="897.5" y="700">2</text>
+  <text class="edge" x="897.5" y="653">right</text>
+  <rect class="node stmt" x="1085.58" y="564" width="86" height="54" rx="9"/>
+  <text class="title" x="1128.58" y="596">Block</text>
+  <text class="edge" x="1128.58" y="557">then</text>
+  <rect class="node stmt" x="1082.17" y="660" width="92.8" height="54" rx="9"/>
+  <text class="title" x="1128.58" y="692">ExprStmt</text>
+  <rect class="node expr" x="1074.08" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="1128.58" y="778">MethodCall</text>
+  <text class="detail" x="1128.58" y="796">println</text>
+  <rect class="node expr" x="980.05" y="852" width="117.1" height="54" rx="9"/>
+  <text class="title" x="1038.6" y="874">FieldAccess</text>
+  <text class="detail" x="1038.6" y="892">.out</text>
+  <text class="edge" x="1038.6" y="845">object</text>
+  <rect class="node lit" x="984.1" y="948" width="109" height="54" rx="9"/>
+  <text class="title" x="1038.6" y="970">Identifier</text>
+  <text class="detail" x="1038.6" y="988">System</text>
+  <text class="edge" x="1038.6" y="941">object</text>
+  <rect class="node lit" x="1125.2" y="852" width="186.7" height="54" rx="9"/>
+  <text class="title" x="1218.55" y="874">StringLiteral</text>
+  <text class="detail" x="1218.55" y="892">&quot;Float condition: true&quot;</text>
+  <text class="edge" x="1218.55" y="845">arg</text>
+  <rect class="node stmt" x="1514.3" y="468" width="92.8" height="54" rx="9"/>
+  <text class="title" x="1560.7" y="500">ExprStmt</text>
+  <rect class="node expr" x="1506.2" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="1560.7" y="586">MethodCall</text>
+  <text class="detail" x="1560.7" y="604">println</text>
+  <rect class="node expr" x="1331.85" y="660" width="117.1" height="54" rx="9"/>
+  <text class="title" x="1390.4" y="682">FieldAccess</text>
+  <text class="detail" x="1390.4" y="700">.out</text>
+  <text class="edge" x="1390.4" y="653">object</text>
+  <rect class="node lit" x="1335.9" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="1390.4" y="778">Identifier</text>
+  <text class="detail" x="1390.4" y="796">System</text>
+  <text class="edge" x="1390.4" y="749">object</text>
+  <rect class="node expr" x="1676.5" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="1731" y="682">BinaryExpr</text>
+  <text class="detail" x="1731" y="700">&amp;&amp;</text>
+  <text class="edge" x="1731" y="653">arg</text>
+  <rect class="node expr" x="1543.5" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="1598" y="778">BinaryExpr</text>
+  <text class="detail" x="1598" y="796">&gt;</text>
+  <text class="edge" x="1598" y="749">left</text>
+  <rect class="node lit" x="1477" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="1531.5" y="874">Identifier</text>
+  <text class="detail" x="1531.5" y="892">a</text>
+  <text class="edge" x="1531.5" y="845">left</text>
+  <rect class="node lit" x="1610" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="1664.5" y="874">Identifier</text>
+  <text class="detail" x="1664.5" y="892">b</text>
+  <text class="edge" x="1664.5" y="845">right</text>
+  <rect class="node expr" x="1809.5" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="1864" y="778">BinaryExpr</text>
+  <text class="detail" x="1864" y="796">!=</text>
+  <text class="edge" x="1864" y="749">right</text>
+  <rect class="node lit" x="1743" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="1797.5" y="874">Identifier</text>
+  <text class="detail" x="1797.5" y="892">b</text>
+  <text class="edge" x="1797.5" y="845">left</text>
+  <rect class="node lit" x="1876" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="1930.5" y="874">IntLiteral</text>
+  <text class="detail" x="1930.5" y="892">0</text>
+  <text class="edge" x="1930.5" y="845">right</text>
+  <rect class="node stmt" x="2187.4" y="468" width="92.8" height="54" rx="9"/>
+  <text class="title" x="2233.8" y="500">ExprStmt</text>
+  <rect class="node expr" x="2179.3" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="2233.8" y="586">MethodCall</text>
+  <text class="detail" x="2233.8" y="604">println</text>
+  <rect class="node expr" x="2004.95" y="660" width="117.1" height="54" rx="9"/>
+  <text class="title" x="2063.5" y="682">FieldAccess</text>
+  <text class="detail" x="2063.5" y="700">.out</text>
+  <text class="edge" x="2063.5" y="653">object</text>
+  <rect class="node lit" x="2009" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="2063.5" y="778">Identifier</text>
+  <text class="detail" x="2063.5" y="796">System</text>
+  <text class="edge" x="2063.5" y="749">object</text>
+  <rect class="node expr" x="2349.6" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="2404.1" y="682">BinaryExpr</text>
+  <text class="detail" x="2404.1" y="700">||</text>
+  <text class="edge" x="2404.1" y="653">arg</text>
+  <rect class="node expr" x="2216.6" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="2271.1" y="778">BinaryExpr</text>
+  <text class="detail" x="2271.1" y="796">&lt;</text>
+  <text class="edge" x="2271.1" y="749">left</text>
+  <rect class="node lit" x="2150.1" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="2204.6" y="874">Identifier</text>
+  <text class="detail" x="2204.6" y="892">a</text>
+  <text class="edge" x="2204.6" y="845">left</text>
+  <rect class="node lit" x="2283.1" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="2337.6" y="874">Identifier</text>
+  <text class="detail" x="2337.6" y="892">b</text>
+  <text class="edge" x="2337.6" y="845">right</text>
+  <rect class="node expr" x="2482.6" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="2537.1" y="778">BinaryExpr</text>
+  <text class="detail" x="2537.1" y="796">==</text>
+  <text class="edge" x="2537.1" y="749">right</text>
+  <rect class="node lit" x="2416.1" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="2470.6" y="874">Identifier</text>
+  <text class="detail" x="2470.6" y="892">b</text>
+  <text class="edge" x="2470.6" y="845">left</text>
+  <rect class="node lit" x="2549.1" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="2603.6" y="874">IntLiteral</text>
+  <text class="detail" x="2603.6" y="892">5</text>
+  <text class="edge" x="2603.6" y="845">right</text>
+  <rect class="node stmt" x="2794" y="468" width="92.8" height="54" rx="9"/>
+  <text class="title" x="2840.4" y="500">ExprStmt</text>
+  <rect class="node expr" x="2785.9" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="2840.4" y="586">MethodCall</text>
+  <text class="detail" x="2840.4" y="604">println</text>
+  <rect class="node expr" x="2678.05" y="660" width="117.1" height="54" rx="9"/>
+  <text class="title" x="2736.6" y="682">FieldAccess</text>
+  <text class="detail" x="2736.6" y="700">.out</text>
+  <text class="edge" x="2736.6" y="653">object</text>
+  <rect class="node lit" x="2682.1" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="2736.6" y="778">Identifier</text>
+  <text class="detail" x="2736.6" y="796">System</text>
+  <text class="edge" x="2736.6" y="749">object</text>
+  <rect class="node expr" x="2893.75" y="660" width="100.9" height="54" rx="9"/>
+  <text class="title" x="2944.2" y="682">UnaryExpr</text>
+  <text class="detail" x="2944.2" y="700">pre-!</text>
+  <text class="edge" x="2944.2" y="653">arg</text>
+  <rect class="node expr" x="2889.7" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="2944.2" y="778">BinaryExpr</text>
+  <text class="detail" x="2944.2" y="796">==</text>
+  <text class="edge" x="2944.2" y="749">operand</text>
+  <rect class="node lit" x="2823.2" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="2877.7" y="874">Identifier</text>
+  <text class="detail" x="2877.7" y="892">a</text>
+  <text class="edge" x="2877.7" y="845">left</text>
+  <rect class="node lit" x="2956.2" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="3010.7" y="874">Identifier</text>
+  <text class="detail" x="3010.7" y="892">b</text>
+  <text class="edge" x="3010.7" y="845">right</text>
+  <rect class="node stmt" x="4135.31" y="468" width="86" height="54" rx="9"/>
+  <text class="title" x="4178.31" y="500">IfStmt</text>
+  <rect class="node expr" x="3288.7" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="3343.2" y="586">BinaryExpr</text>
+  <text class="detail" x="3343.2" y="604">&amp;&amp;</text>
+  <text class="edge" x="3343.2" y="557">cond</text>
+  <rect class="node expr" x="3155.7" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="3210.2" y="682">BinaryExpr</text>
+  <text class="detail" x="3210.2" y="700">&gt;</text>
+  <text class="edge" x="3210.2" y="653">left</text>
+  <rect class="node lit" x="3089.2" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="3143.7" y="778">Identifier</text>
+  <text class="detail" x="3143.7" y="796">a</text>
+  <text class="edge" x="3143.7" y="749">left</text>
+  <rect class="node lit" x="3222.2" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="3276.7" y="778">Identifier</text>
+  <text class="detail" x="3276.7" y="796">b</text>
+  <text class="edge" x="3276.7" y="749">right</text>
+  <rect class="node expr" x="3421.7" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="3476.2" y="682">BinaryExpr</text>
+  <text class="detail" x="3476.2" y="700">&gt;</text>
+  <text class="edge" x="3476.2" y="653">right</text>
+  <rect class="node lit" x="3355.2" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="3409.7" y="778">Identifier</text>
+  <text class="detail" x="3409.7" y="796">b</text>
+  <text class="edge" x="3409.7" y="749">left</text>
+  <rect class="node lit" x="3488.2" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="3542.7" y="778">IntLiteral</text>
+  <text class="detail" x="3542.7" y="796">0</text>
+  <text class="edge" x="3542.7" y="749">right</text>
+  <rect class="node stmt" x="4023.98" y="564" width="86" height="54" rx="9"/>
+  <text class="title" x="4066.98" y="596">Block</text>
+  <text class="edge" x="4066.98" y="557">then</text>
+  <rect class="node stmt" x="3707.2" y="660" width="92.8" height="54" rx="9"/>
+  <text class="title" x="3753.6" y="692">ExprStmt</text>
+  <rect class="node expr" x="3699.1" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="3753.6" y="778">MethodCall</text>
+  <text class="detail" x="3753.6" y="796">println</text>
+  <rect class="node expr" x="3617.15" y="852" width="117.1" height="54" rx="9"/>
+  <text class="title" x="3675.7" y="874">FieldAccess</text>
+  <text class="detail" x="3675.7" y="892">.out</text>
+  <text class="edge" x="3675.7" y="845">object</text>
+  <rect class="node lit" x="3621.2" y="948" width="109" height="54" rx="9"/>
+  <text class="title" x="3675.7" y="970">Identifier</text>
+  <text class="detail" x="3675.7" y="988">System</text>
+  <text class="edge" x="3675.7" y="941">object</text>
+  <rect class="node lit" x="3762.3" y="852" width="138.4" height="54" rx="9"/>
+  <text class="title" x="3831.5" y="874">StringLiteral</text>
+  <text class="detail" x="3831.5" y="892">&quot;Outer IF: true&quot;</text>
+  <text class="edge" x="3831.5" y="845">arg</text>
+  <rect class="node stmt" x="4337.36" y="660" width="86" height="54" rx="9"/>
+  <text class="title" x="4380.36" y="692">IfStmt</text>
+  <rect class="node expr" x="3991.2" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="4045.7" y="778">BinaryExpr</text>
+  <text class="detail" x="4045.7" y="796">&gt;=</text>
+  <text class="edge" x="4045.7" y="749">cond</text>
+  <rect class="node lit" x="3924.7" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="3979.2" y="874">Identifier</text>
+  <text class="detail" x="3979.2" y="892">a</text>
+  <text class="edge" x="3979.2" y="845">left</text>
+  <rect class="node lit" x="4057.7" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="4112.2" y="874">IntLiteral</text>
+  <text class="detail" x="4112.2" y="892">10</text>
+  <text class="edge" x="4112.2" y="845">right</text>
+  <rect class="node stmt" x="4302.52" y="756" width="86" height="54" rx="9"/>
+  <text class="title" x="4345.52" y="788">Block</text>
+  <text class="edge" x="4345.52" y="749">then</text>
+  <rect class="node stmt" x="4299.12" y="852" width="92.8" height="54" rx="9"/>
+  <text class="title" x="4345.52" y="884">ExprStmt</text>
+  <rect class="node expr" x="4291.02" y="948" width="109" height="54" rx="9"/>
+  <text class="title" x="4345.52" y="970">MethodCall</text>
+  <text class="detail" x="4345.52" y="988">println</text>
+  <rect class="node expr" x="4186.65" y="1044" width="117.1" height="54" rx="9"/>
+  <text class="title" x="4245.2" y="1066">FieldAccess</text>
+  <text class="detail" x="4245.2" y="1084">.out</text>
+  <text class="edge" x="4245.2" y="1037">object</text>
+  <rect class="node lit" x="4190.7" y="1140" width="109" height="54" rx="9"/>
+  <text class="title" x="4245.2" y="1162">Identifier</text>
+  <text class="detail" x="4245.2" y="1180">System</text>
+  <text class="edge" x="4245.2" y="1133">object</text>
+  <rect class="node lit" x="4331.8" y="1044" width="228.1" height="54" rx="9"/>
+  <text class="title" x="4445.85" y="1066">StringLiteral</text>
+  <text class="detail" x="4445.85" y="1084">&quot;Nested IF: a is at least 10&quot;</text>
+  <text class="edge" x="4445.85" y="1037">arg</text>
+  <rect class="node stmt" x="4672.02" y="756" width="86" height="54" rx="9"/>
+  <text class="title" x="4715.02" y="788">Block</text>
+  <text class="edge" x="4715.02" y="749">else</text>
+  <rect class="node stmt" x="4668.62" y="852" width="92.8" height="54" rx="9"/>
+  <text class="title" x="4715.02" y="884">ExprStmt</text>
+  <rect class="node expr" x="4660.52" y="948" width="109" height="54" rx="9"/>
+  <text class="title" x="4715.02" y="970">MethodCall</text>
+  <text class="detail" x="4715.02" y="988">println</text>
+  <rect class="node expr" x="4579.85" y="1044" width="117.1" height="54" rx="9"/>
+  <text class="title" x="4638.4" y="1066">FieldAccess</text>
+  <text class="detail" x="4638.4" y="1084">.out</text>
+  <text class="edge" x="4638.4" y="1037">object</text>
+  <rect class="node lit" x="4583.9" y="1140" width="109" height="54" rx="9"/>
+  <text class="title" x="4638.4" y="1162">Identifier</text>
+  <text class="detail" x="4638.4" y="1180">System</text>
+  <text class="edge" x="4638.4" y="1133">object</text>
+  <rect class="node lit" x="4725" y="1044" width="133.3" height="54" rx="9"/>
+  <text class="title" x="4791.65" y="1066">StringLiteral</text>
+  <text class="detail" x="4791.65" y="1084">&quot;Nested ELSE&quot;</text>
+  <text class="edge" x="4791.65" y="1037">arg</text>
+  <rect class="node stmt" x="4970.42" y="564" width="86" height="54" rx="9"/>
+  <text class="title" x="5013.42" y="596">Block</text>
+  <text class="edge" x="5013.42" y="557">else</text>
+  <rect class="node stmt" x="4967.02" y="660" width="92.8" height="54" rx="9"/>
+  <text class="title" x="5013.42" y="692">ExprStmt</text>
+  <rect class="node expr" x="4958.92" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="5013.42" y="778">MethodCall</text>
+  <text class="detail" x="5013.42" y="796">println</text>
+  <rect class="node expr" x="4878.25" y="852" width="117.1" height="54" rx="9"/>
+  <text class="title" x="4936.8" y="874">FieldAccess</text>
+  <text class="detail" x="4936.8" y="892">.out</text>
+  <text class="edge" x="4936.8" y="845">object</text>
+  <rect class="node lit" x="4882.3" y="948" width="109" height="54" rx="9"/>
+  <text class="title" x="4936.8" y="970">Identifier</text>
+  <text class="detail" x="4936.8" y="988">System</text>
+  <text class="edge" x="4936.8" y="941">object</text>
+  <rect class="node lit" x="5023.4" y="852" width="133.3" height="54" rx="9"/>
+  <text class="title" x="5090.05" y="874">StringLiteral</text>
+  <text class="detail" x="5090.05" y="892">&quot;Outer ELSE&quot;</text>
+  <text class="edge" x="5090.05" y="845">arg</text>
+  <rect class="node stmt" x="5648.31" y="468" width="100.9" height="54" rx="9"/>
+  <text class="title" x="5698.76" y="500">WhileStmt</text>
+  <rect class="node expr" x="5247.2" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="5301.7" y="586">BinaryExpr</text>
+  <text class="detail" x="5301.7" y="604">&lt;</text>
+  <text class="edge" x="5301.7" y="557">cond</text>
+  <rect class="node lit" x="5180.7" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="5235.2" y="682">Identifier</text>
+  <text class="detail" x="5235.2" y="700">i</text>
+  <text class="edge" x="5235.2" y="653">left</text>
+  <rect class="node lit" x="5313.7" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="5368.2" y="682">IntLiteral</text>
+  <text class="detail" x="5368.2" y="700">3</text>
+  <text class="edge" x="5368.2" y="653">right</text>
+  <rect class="node stmt" x="6052.81" y="564" width="86" height="54" rx="9"/>
+  <text class="title" x="6095.81" y="596">Block</text>
+  <text class="edge" x="6095.81" y="557">body</text>
+  <rect class="node stmt" x="5808.92" y="660" width="86" height="54" rx="9"/>
+  <text class="title" x="5851.92" y="692">IfStmt</text>
+  <rect class="node expr" x="5513.2" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="5567.7" y="778">BinaryExpr</text>
+  <text class="detail" x="5567.7" y="796">==</text>
+  <text class="edge" x="5567.7" y="749">cond</text>
+  <rect class="node lit" x="5446.7" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="5501.2" y="874">Identifier</text>
+  <text class="detail" x="5501.2" y="892">i</text>
+  <text class="edge" x="5501.2" y="845">left</text>
+  <rect class="node lit" x="5579.7" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="5634.2" y="874">IntLiteral</text>
+  <text class="detail" x="5634.2" y="892">1</text>
+  <text class="edge" x="5634.2" y="845">right</text>
+  <rect class="node stmt" x="5800.82" y="756" width="86" height="54" rx="9"/>
+  <text class="title" x="5843.82" y="788">Block</text>
+  <text class="edge" x="5843.82" y="749">then</text>
+  <rect class="node stmt" x="5797.43" y="852" width="92.8" height="54" rx="9"/>
+  <text class="title" x="5843.82" y="884">ExprStmt</text>
+  <rect class="node expr" x="5789.32" y="948" width="109" height="54" rx="9"/>
+  <text class="title" x="5843.82" y="970">MethodCall</text>
+  <text class="detail" x="5843.82" y="988">println</text>
+  <rect class="node expr" x="5708.65" y="1044" width="117.1" height="54" rx="9"/>
+  <text class="title" x="5767.2" y="1066">FieldAccess</text>
+  <text class="detail" x="5767.2" y="1084">.out</text>
+  <text class="edge" x="5767.2" y="1037">object</text>
+  <rect class="node lit" x="5712.7" y="1140" width="109" height="54" rx="9"/>
+  <text class="title" x="5767.2" y="1162">Identifier</text>
+  <text class="detail" x="5767.2" y="1180">System</text>
+  <text class="edge" x="5767.2" y="1133">object</text>
+  <rect class="node lit" x="5853.8" y="1044" width="133.3" height="54" rx="9"/>
+  <text class="title" x="5920.45" y="1066">StringLiteral</text>
+  <text class="detail" x="5920.45" y="1084">&quot;i is one&quot;</text>
+  <text class="edge" x="5920.45" y="1037">arg</text>
+  <rect class="node stmt" x="6093.15" y="756" width="86" height="54" rx="9"/>
+  <text class="title" x="6136.15" y="788">Block</text>
+  <text class="edge" x="6136.15" y="749">else</text>
+  <rect class="node stmt" x="6089.75" y="852" width="92.8" height="54" rx="9"/>
+  <text class="title" x="6136.15" y="884">ExprStmt</text>
+  <rect class="node expr" x="6081.65" y="948" width="109" height="54" rx="9"/>
+  <text class="title" x="6136.15" y="970">MethodCall</text>
+  <text class="detail" x="6136.15" y="988">println</text>
+  <rect class="node expr" x="6007.05" y="1044" width="117.1" height="54" rx="9"/>
+  <text class="title" x="6065.6" y="1066">FieldAccess</text>
+  <text class="detail" x="6065.6" y="1084">.out</text>
+  <text class="edge" x="6065.6" y="1037">object</text>
+  <rect class="node lit" x="6011.1" y="1140" width="109" height="54" rx="9"/>
+  <text class="title" x="6065.6" y="1162">Identifier</text>
+  <text class="detail" x="6065.6" y="1180">System</text>
+  <text class="edge" x="6065.6" y="1133">object</text>
+  <rect class="node lit" x="6152.2" y="1044" width="109" height="54" rx="9"/>
+  <text class="title" x="6206.7" y="1066">Identifier</text>
+  <text class="detail" x="6206.7" y="1084">i</text>
+  <text class="edge" x="6206.7" y="1037">arg</text>
+  <rect class="node stmt" x="6293.3" y="660" width="92.8" height="54" rx="9"/>
+  <text class="title" x="6339.7" y="692">ExprStmt</text>
+  <rect class="node expr" x="6289.25" y="756" width="100.9" height="54" rx="9"/>
+  <text class="title" x="6339.7" y="778">UnaryExpr</text>
+  <text class="detail" x="6339.7" y="796">post-++</text>
+  <rect class="node lit" x="6285.2" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="6339.7" y="874">Identifier</text>
+  <text class="detail" x="6339.7" y="892">i</text>
+  <text class="edge" x="6339.7" y="845">operand</text>
+  <rect class="node stmt" x="6870" y="468" width="86" height="54" rx="9"/>
+  <text class="title" x="6913" y="500">ForStmt</text>
+  <rect class="node stmt" x="6429.7" y="564" width="86" height="54" rx="9"/>
+  <text class="title" x="6472.7" y="586">VarDecl</text>
+  <text class="detail" x="6472.7" y="604">int j</text>
+  <text class="edge" x="6472.7" y="557">init</text>
+  <rect class="node lit" x="6418.2" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="6472.7" y="682">IntLiteral</text>
+  <text class="detail" x="6472.7" y="700">0</text>
+  <text class="edge" x="6472.7" y="653">init</text>
+  <rect class="node expr" x="6617.7" y="564" width="109" height="54" rx="9"/>
+  <text class="title" x="6672.2" y="586">BinaryExpr</text>
+  <text class="detail" x="6672.2" y="604">&lt;</text>
+  <text class="edge" x="6672.2" y="557">cond</text>
+  <rect class="node lit" x="6551.2" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="6605.7" y="682">Identifier</text>
+  <text class="detail" x="6605.7" y="700">j</text>
+  <text class="edge" x="6605.7" y="653">left</text>
+  <rect class="node lit" x="6684.2" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="6738.7" y="682">IntLiteral</text>
+  <text class="detail" x="6738.7" y="700">3</text>
+  <text class="edge" x="6738.7" y="653">right</text>
+  <rect class="node expr" x="6821.25" y="564" width="100.9" height="54" rx="9"/>
+  <text class="title" x="6871.7" y="586">UnaryExpr</text>
+  <text class="detail" x="6871.7" y="604">post-++</text>
+  <text class="edge" x="6871.7" y="557">update</text>
+  <rect class="node lit" x="6817.2" y="660" width="109" height="54" rx="9"/>
+  <text class="title" x="6871.7" y="682">Identifier</text>
+  <text class="detail" x="6871.7" y="700">j</text>
+  <text class="edge" x="6871.7" y="653">operand</text>
+  <rect class="node stmt" x="7310.31" y="564" width="86" height="54" rx="9"/>
+  <text class="title" x="7353.31" y="596">Block</text>
+  <text class="edge" x="7353.31" y="557">body</text>
+  <rect class="node stmt" x="7310.31" y="660" width="86" height="54" rx="9"/>
+  <text class="title" x="7353.31" y="692">IfStmt</text>
+  <rect class="node expr" x="7016.7" y="756" width="109" height="54" rx="9"/>
+  <text class="title" x="7071.2" y="778">BinaryExpr</text>
+  <text class="detail" x="7071.2" y="796">!=</text>
+  <text class="edge" x="7071.2" y="749">cond</text>
+  <rect class="node lit" x="6950.2" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="7004.7" y="874">Identifier</text>
+  <text class="detail" x="7004.7" y="892">j</text>
+  <text class="edge" x="7004.7" y="845">left</text>
+  <rect class="node lit" x="7083.2" y="852" width="109" height="54" rx="9"/>
+  <text class="title" x="7137.7" y="874">IntLiteral</text>
+  <text class="detail" x="7137.7" y="892">1</text>
+  <text class="edge" x="7137.7" y="845">right</text>
+  <rect class="node stmt" x="7592.41" y="756" width="86" height="54" rx="9"/>
+  <text class="title" x="7635.41" y="788">Block</text>
+  <text class="edge" x="7635.41" y="749">then</text>
+  <rect class="node stmt" x="7592.41" y="852" width="86" height="54" rx="9"/>
+  <text class="title" x="7635.41" y="884">IfStmt</text>
+  <rect class="node expr" x="7282.7" y="948" width="109" height="54" rx="9"/>
+  <text class="title" x="7337.2" y="970">BinaryExpr</text>
+  <text class="detail" x="7337.2" y="988">==</text>
+  <text class="edge" x="7337.2" y="941">cond</text>
+  <rect class="node lit" x="7216.2" y="1044" width="109" height="54" rx="9"/>
+  <text class="title" x="7270.7" y="1066">Identifier</text>
+  <text class="detail" x="7270.7" y="1084">j</text>
+  <text class="edge" x="7270.7" y="1037">left</text>
+  <rect class="node lit" x="7349.2" y="1044" width="109" height="54" rx="9"/>
+  <text class="title" x="7403.7" y="1066">IntLiteral</text>
+  <text class="detail" x="7403.7" y="1084">0</text>
+  <text class="edge" x="7403.7" y="1037">right</text>
+  <rect class="node stmt" x="7575.05" y="948" width="86" height="54" rx="9"/>
+  <text class="title" x="7618.05" y="980">Block</text>
+  <text class="edge" x="7618.05" y="941">then</text>
+  <rect class="node stmt" x="7571.65" y="1044" width="92.8" height="54" rx="9"/>
+  <text class="title" x="7618.05" y="1076">ExprStmt</text>
+  <rect class="node expr" x="7563.55" y="1140" width="109" height="54" rx="9"/>
+  <text class="title" x="7618.05" y="1162">MethodCall</text>
+  <text class="detail" x="7618.05" y="1180">println</text>
+  <rect class="node expr" x="7478.15" y="1236" width="117.1" height="54" rx="9"/>
+  <text class="title" x="7536.7" y="1258">FieldAccess</text>
+  <text class="detail" x="7536.7" y="1276">.out</text>
+  <text class="edge" x="7536.7" y="1229">object</text>
+  <rect class="node lit" x="7482.2" y="1332" width="109" height="54" rx="9"/>
+  <text class="title" x="7536.7" y="1354">Identifier</text>
+  <text class="detail" x="7536.7" y="1372">System</text>
+  <text class="edge" x="7536.7" y="1325">object</text>
+  <rect class="node lit" x="7623.3" y="1236" width="152.2" height="54" rx="9"/>
+  <text class="title" x="7699.4" y="1258">StringLiteral</text>
+  <text class="detail" x="7699.4" y="1276">&quot;nested for: zero&quot;</text>
+  <text class="edge" x="7699.4" y="1229">arg</text>
+  <rect class="node stmt" x="7890.62" y="948" width="86" height="54" rx="9"/>
+  <text class="title" x="7933.62" y="980">Block</text>
+  <text class="edge" x="7933.62" y="941">else</text>
+  <rect class="node stmt" x="7887.23" y="1044" width="92.8" height="54" rx="9"/>
+  <text class="title" x="7933.62" y="1076">ExprStmt</text>
+  <rect class="node expr" x="7879.12" y="1140" width="109" height="54" rx="9"/>
+  <text class="title" x="7933.62" y="1162">MethodCall</text>
+  <text class="detail" x="7933.62" y="1180">println</text>
+  <rect class="node expr" x="7795.45" y="1236" width="117.1" height="54" rx="9"/>
+  <text class="title" x="7854" y="1258">FieldAccess</text>
+  <text class="detail" x="7854" y="1276">.out</text>
+  <text class="edge" x="7854" y="1229">object</text>
+  <rect class="node lit" x="7799.5" y="1332" width="109" height="54" rx="9"/>
+  <text class="title" x="7854" y="1354">Identifier</text>
+  <text class="detail" x="7854" y="1372">System</text>
+  <text class="edge" x="7854" y="1325">object</text>
+  <rect class="node lit" x="7940.6" y="1236" width="145.3" height="54" rx="9"/>
+  <text class="title" x="8013.25" y="1258">StringLiteral</text>
+  <text class="detail" x="8013.25" y="1276">&quot;nested for: two&quot;</text>
+  <text class="edge" x="8013.25" y="1229">arg</text>
+</svg>

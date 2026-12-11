@@ -1,0 +1,20 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public ForLoop
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            `-- ForStmt
+                |-- init: VarDecl  int i
+                |   `-- init: IntLiteral  1
+                |-- cond: BinaryExpr  <=
+                |   |-- left: Identifier  i
+                |   `-- right: IntLiteral  5
+                |-- update: UnaryExpr  post-++
+                |   `-- operand: Identifier  i
+                `-- body: Block
+                    `-- ExprStmt
+                        `-- MethodCall  println
+                            |-- object: FieldAccess  .out
+                            |   `-- object: Identifier  System
+                            `-- arg: Identifier  i

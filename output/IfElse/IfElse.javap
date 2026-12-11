@@ -1,0 +1,71 @@
+Classfile /E:/CS-Compiler-Mini-JVM-Control-Flow-Samples/CS-Compiler-Mini-JVM-Extended/output/IfElse/IfElse.class
+  Last modified 28 Nov 2026; size 398 bytes
+  SHA-256 checksum 94f1e29a0687f310b699b8cb22a5899f02a5a41c2cf8207992692479a3945db9
+public class IfElse
+  minor version: 0
+  major version: 52
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // IfElse
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 0
+Constant pool:
+   #1 = Utf8               IfElse
+   #2 = Class              #1             // IfElse
+   #3 = Utf8               java/lang/Object
+   #4 = Class              #3             // java/lang/Object
+   #5 = Utf8               main
+   #6 = Utf8               ([Ljava/lang/String;)V
+   #7 = Utf8               java/lang/System
+   #8 = Class              #7             // java/lang/System
+   #9 = Utf8               out
+  #10 = Utf8               Ljava/io/PrintStream;
+  #11 = NameAndType        #9:#10         // out:Ljava/io/PrintStream;
+  #12 = Fieldref           #8.#11         // java/lang/System.out:Ljava/io/PrintStream;
+  #13 = Utf8               ODD
+  #14 = String             #13            // ODD
+  #15 = Utf8               java/io/PrintStream
+  #16 = Class              #15            // java/io/PrintStream
+  #17 = Utf8               println
+  #18 = Utf8               (Ljava/lang/String;)V
+  #19 = NameAndType        #17:#18        // println:(Ljava/lang/String;)V
+  #20 = Methodref          #16.#19        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #21 = Utf8               java/lang/Throwable
+  #22 = Class              #21            // java/lang/Throwable
+  #23 = Utf8               <init>
+  #24 = Utf8               ()V
+  #25 = NameAndType        #23:#24        // "<init>":()V
+  #26 = Methodref          #4.#25         // java/lang/Object."<init>":()V
+  #27 = Utf8               Code
+  #28 = Utf8               StackMapTable
+{
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=1
+         0: bipush        7
+         2: istore_1
+         3: goto          6
+         6: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         9: ldc           #14                 // String ODD
+        11: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        14: return
+        15: athrow
+      StackMapTable: number_of_entries = 2
+        frame_type = 252 /* append */
+          offset_delta = 6
+          locals = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 8
+          locals = []
+          stack = [ class java/lang/Throwable ]
+
+  public IfElse();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #26                 // Method java/lang/Object."<init>":()V
+         4: return
+}

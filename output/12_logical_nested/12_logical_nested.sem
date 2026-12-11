@@ -1,0 +1,41 @@
+=== Semantic Analysis Report ===
+  No errors found.
+
+=== Symbol Table ===
+
+  Scope[0] global                                  (depth 0, 3 symbols)
+  +--------+--------------------+------------------+------+------+--------------------------------------+
+  | Kind   | Name               | Type / Signature | Slot | Line | Details                              |
+  +--------+--------------------+------------------+------+------+--------------------------------------+
+  | CLASS  | LogicalNested      | LogicalNested    | -    | 1    | class declaration                    |
+  | METHOD | LogicalNested.main | void (String[])  | -    | 2    | static method                        |
+  | METHOD | main               | void (String[])  | -    | 2    | unqualified alias for in-class calls |
+  +--------+--------------------+------------------+------+------+--------------------------------------+
+
+  Scope[2] method LogicalNested.main               (depth 2, 1 symbol)
+  +-------+------+------------------+------+------+------------------+
+  | Kind  | Name | Type / Signature | Slot | Line | Details          |
+  +-------+------+------------------+------+------+------------------+
+  | PARAM | args | String[]         | 0    | 2    | method parameter |
+  +-------+------+------------------+------+------+------------------+
+
+  Scope[3] block                                   (depth 3, 4 symbols)
+  +------+-------+------------------+------+------+----------------+
+  | Kind | Name  | Type / Signature | Slot | Line | Details        |
+  +------+-------+------------------+------+------+----------------+
+  | VAR  | a     | int              | 1    | 3    | local variable |
+  | VAR  | b     | int              | 2    | 4    | local variable |
+  | VAR  | i     | int              | 3    | 5    | local variable |
+  | VAR  | score | float            | 4    | 6    | local variable |
+  +------+-------+------------------+------+------+----------------+
+
+  Scope[12] for-loop                               (depth 4, 1 symbol)
+  +------+------+------------------+------+------+----------------+
+  | Kind | Name | Type / Signature | Slot | Line | Details        |
+  +------+------+------------------+------+------+----------------+
+  | VAR  | j    | int              | 5    | 36   | local variable |
+  +------+------+------------------+------+------+----------------+
+
+  Totals: 9 symbols in 4 scopes
+          classes 1 | methods 2 | fields 0 | params 1 | vars 5
+          (1 unqualified method alias; they point at the same method declaration)

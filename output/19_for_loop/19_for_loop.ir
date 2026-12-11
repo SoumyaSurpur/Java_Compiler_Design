@@ -1,0 +1,18 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class ForLoop
+
+  .method ForLoop.main : (String[] args) -> void
+    i = 1
+L0:
+    t0 = i <= 5
+    iffalse t0 goto L2
+    println i
+L1:
+    t1 = i + 1
+    i = t1
+    goto L0
+L2:
+    return
+  .end method
+.end class

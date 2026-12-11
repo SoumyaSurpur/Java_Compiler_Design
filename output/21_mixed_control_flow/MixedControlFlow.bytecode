@@ -1,0 +1,101 @@
+public class MixedControlFlow {
+  public static void main(java.lang.String[]);
+    Code:
+       0: iconst_3
+       1: istore        12
+       3: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       6: ldc           #14                 // String POSITIVE
+       8: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      11: goto          22
+      14: nop
+      15: nop
+      16: nop
+      17: nop
+      18: nop
+      19: nop
+      20: nop
+      21: athrow
+      22: iconst_1
+      23: istore_1
+      24: iload_1
+      25: iconst_3
+      26: if_icmple     33
+      29: iconst_0
+      30: goto          34
+      33: iconst_1
+      34: istore        4
+      36: iload         4
+      38: ifeq          95
+      41: iload_1
+      42: iconst_2
+      43: if_icmpne     50
+      46: iconst_0
+      47: goto          51
+      50: iconst_1
+      51: istore        5
+      53: iload_1
+      54: iconst_0
+      55: if_icmpgt     62
+      58: iconst_0
+      59: goto          63
+      62: iconst_1
+      63: istore        6
+      65: iload         5
+      67: iload         6
+      69: iand
+      70: istore        7
+      72: iload         7
+      74: ifeq          84
+      77: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      80: iload_1
+      81: invokevirtual #25                 // Method java/io/PrintStream.println:(I)V
+      84: iload_1
+      85: iconst_1
+      86: iadd
+      87: istore        8
+      89: iload         8
+      91: istore_1
+      92: goto          24
+      95: iconst_1
+      96: istore_2
+      97: iload_2
+      98: iconst_3
+      99: if_icmple     106
+     102: iconst_0
+     103: goto          107
+     106: iconst_1
+     107: istore        9
+     109: iload         9
+     111: ifeq          160
+     114: iload_2
+     115: iconst_3
+     116: if_icmpeq     123
+     119: iconst_0
+     120: goto          124
+     123: iconst_1
+     124: istore        10
+     126: iload         10
+     128: ifeq          142
+     131: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+     134: ldc           #27                 // String FOR FINISHED
+     136: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     139: goto          149
+     142: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+     145: iload_2
+     146: invokevirtual #25                 // Method java/io/PrintStream.println:(I)V
+     149: iload_2
+     150: iconst_1
+     151: iadd
+     152: istore        11
+     154: iload         11
+     156: istore_2
+     157: goto          97
+     160: return
+     161: athrow
+
+  public MixedControlFlow();
+    Code:
+       0: aload_0
+       1: invokespecial #35                 // Method java/lang/Object."<init>":()V
+       4: return
+}

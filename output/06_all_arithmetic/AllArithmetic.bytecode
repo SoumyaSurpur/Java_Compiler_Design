@@ -1,0 +1,41 @@
+public class AllArithmetic {
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        10
+       2: istore_1
+       3: iconst_5
+       4: istore_2
+       5: bipush        15
+       7: istore_3
+       8: iconst_5
+       9: istore        4
+      11: bipush        50
+      13: istore        5
+      15: iconst_2
+      16: istore        6
+      18: iconst_0
+      19: istore        7
+      21: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      24: bipush        15
+      26: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      29: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      32: iconst_5
+      33: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      36: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      39: bipush        50
+      41: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      44: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      47: iconst_2
+      48: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      51: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      54: iconst_0
+      55: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      58: return
+      59: athrow
+
+  public AllArithmetic();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: return
+}

@@ -1,0 +1,41 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\16_logical_conditions.java
+  Main Class  : LogicalConditions
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 91 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 34 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 24 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 19 instructions
+                                  Optimization   : Constant Folding (3), Dead Code Eliminated (4)
+                                  Size Reduction : 20.8%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+ELIGIBLE
+SCORE EXISTS
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/16_logical_conditions/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 16_logical_conditions.tokens
+  - AST Tree (ASCII)    : 16_logical_conditions.ast
+  - AST Tree (SVG image): 16_logical_conditions.ast.svg
+  - 53 BNF Conformance  : 16_logical_conditions.bnf
+  - Semantic Symbol Tbl : 16_logical_conditions.sem
+  - Three-Address Code  : 16_logical_conditions.ir
+  - Optimized TAC IR    : 16_logical_conditions.opt.ir
+  - Optimized IR for ASM: 16_logical_conditions.opt.tir
+  - Optimization Report : 16_logical_conditions.opt_report.txt
+  - JVM Binary Class    : LogicalConditions.class
+  - Bytecode Disassembly: LogicalConditions.bytecode
+  - Javap Output        : LogicalConditions.javap
+  - Runtime Output      : 16_logical_conditions.output
+  - Combined Report     : 16_logical_conditions.combined.txt
+================================================================================

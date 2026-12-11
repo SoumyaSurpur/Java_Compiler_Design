@@ -1,0 +1,17 @@
+public class IfOnly {
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        85
+       2: istore_1
+       3: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       6: ldc           #14                 // String PASS
+       8: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      11: return
+      12: athrow
+
+  public IfOnly();
+    Code:
+       0: aload_0
+       1: invokespecial #26                 // Method java/lang/Object."<init>":()V
+       4: return
+}

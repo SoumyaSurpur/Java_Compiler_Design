@@ -1,0 +1,45 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\20_nested_for.java
+  Main Class  : NestedFor
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 60 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 29 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 24 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 22 instructions
+                                  Optimization   : Constant Folding (0), Dead Code Eliminated (0)
+                                  Size Reduction : 8.3%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+1
+2
+1
+2
+1
+2
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/20_nested_for/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 20_nested_for.tokens
+  - AST Tree (ASCII)    : 20_nested_for.ast
+  - AST Tree (SVG image): 20_nested_for.ast.svg
+  - 53 BNF Conformance  : 20_nested_for.bnf
+  - Semantic Symbol Tbl : 20_nested_for.sem
+  - Three-Address Code  : 20_nested_for.ir
+  - Optimized TAC IR    : 20_nested_for.opt.ir
+  - Optimized IR for ASM: 20_nested_for.opt.tir
+  - Optimization Report : 20_nested_for.opt_report.txt
+  - JVM Binary Class    : NestedFor.class
+  - Bytecode Disassembly: NestedFor.bytecode
+  - Javap Output        : NestedFor.javap
+  - Runtime Output      : 20_nested_for.output
+  - Combined Report     : 20_nested_for.combined.txt
+================================================================================

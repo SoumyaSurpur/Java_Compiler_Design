@@ -1,0 +1,40 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples/01_addition.java
+  Main Class  : Addition
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 45 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 27 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 10 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 9 instructions
+                                  Optimization   : Constant Folding (1), Dead Code Eliminated (1)
+                                  Size Reduction : 10.0%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+42
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/01_addition/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 01_addition.tokens
+  - AST Tree (ASCII)    : 01_addition.ast
+  - AST Tree (SVG image): 01_addition.ast.svg
+  - 53 BNF Conformance  : 01_addition.bnf
+  - Semantic Symbol Tbl : 01_addition.sem
+  - Three-Address Code  : 01_addition.ir
+  - Optimized TAC IR    : 01_addition.opt.ir
+  - Optimized IR for ASM: 01_addition.opt.tir
+  - Optimization Report : 01_addition.opt_report.txt
+  - JVM Binary Class    : Addition.class
+  - Bytecode Disassembly: Addition.bytecode
+  - Javap Output        : Addition.javap
+  - Runtime Output      : 01_addition.output
+  - Combined Report     : 01_addition.combined.txt
+================================================================================

@@ -1,0 +1,34 @@
+================================================================================
+                 PHASE 5: IR OPTIMIZATION REPORT                                
+      Techniques: Constant Folding, Constant Propagation, Copy Propagation,     
+                  Common Subexpression Elimination & Dead Code Elimination      
+================================================================================
+
+1. SUMMARY METRICS:
+--------------------------------------------------------------------------------
+  Initial IR Instructions     : 73
+  Optimized IR Instructions   : 69
+  Instructions Eliminated     : 4
+  Code Size Reduction         : 5.5%
+  Total Optimization Passes   : 2
+
+2. TRANSFORMATION BREAKDOWN:
+--------------------------------------------------------------------------------
+  Constant Folding Operations : 1
+  Constant Value Propagations : 2
+  Copy Propagations           : 0
+  Common Subexpressions Elim  : 0
+  Dead Branches Eliminated    : 1
+  Unreachable Code Eliminated : 0
+  Dead Store Temporaries Freed: 1
+  Unreferenced Labels Pruned  : 2
+
+3. DETAILED TRANSFORMATION LOG:
+--------------------------------------------------------------------------------
+  [Pass 1][Constant Prop] Substituted score = 2.5 in instruction t0
+  [Pass 1][Constant Fold] t0 = 2.5 [flt-op] 2  -->  1
+  [Pass 1][Constant Prop] Substituted t0 = 1 in instruction L0
+  [Pass 1][Dead Branch] Eliminated always-true fallthrough 'iffalse 1 goto L0'
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t0 = 1
+
+================================================================================

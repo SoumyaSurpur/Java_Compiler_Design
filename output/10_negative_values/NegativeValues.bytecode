@@ -1,0 +1,46 @@
+public class NegativeValues {
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        -15
+       2: istore_1
+       3: iconst_4
+       4: istore_2
+       5: bipush        -11
+       7: istore        8
+       9: bipush        -19
+      11: istore_3
+      12: bipush        -60
+      14: istore        5
+      16: bipush        -3
+      18: istore        6
+      20: bipush        -3
+      22: istore        7
+      24: bipush        11
+      26: istore        4
+      28: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      31: bipush        -11
+      33: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      36: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      39: bipush        -19
+      41: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      44: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      47: bipush        -60
+      49: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      52: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      55: bipush        -3
+      57: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      60: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      63: bipush        -3
+      65: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      68: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      71: bipush        11
+      73: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      76: return
+      77: athrow
+
+  public NegativeValues();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: return
+}

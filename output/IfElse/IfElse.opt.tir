@@ -1,0 +1,28 @@
+{
+  "format": "javacc-optimized-ir",
+  "version": 2,
+  "classes": [
+    {
+      "name": "IfElse",
+      "super": "",
+      "modifiers": ["public"],
+      "fields": [],
+      "methods": [
+        {
+          "name": "main",
+          "returnType": "void",
+          "modifiers": ["public", "static"],
+          "params": [{"name": "args", "type": "String[]"}],
+          "varTypes": {"args": "String[]", "number": "int", "t0": "int", "t1": "boolean"},
+          "code": [
+            {"op": "ASSIGN", "result": "number", "arg1": "7", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L0", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "boolean", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L0", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "\"ODD\"", "arg2": "", "resultType": "", "arg1Type": "String", "arg2Type": "", "line": 0},
+            {"op": "RETURN_VOID", "result": "", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

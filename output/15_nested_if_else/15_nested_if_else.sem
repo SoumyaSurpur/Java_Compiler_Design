@@ -1,0 +1,31 @@
+=== Semantic Analysis Report ===
+  No errors found.
+
+=== Symbol Table ===
+
+  Scope[0] global                                  (depth 0, 3 symbols)
+  +--------+-------------------+------------------+------+------+--------------------------------------+
+  | Kind   | Name              | Type / Signature | Slot | Line | Details                              |
+  +--------+-------------------+------------------+------+------+--------------------------------------+
+  | CLASS  | NestedIfElse      | NestedIfElse     | -    | 3    | class declaration                    |
+  | METHOD | NestedIfElse.main | void (String[])  | -    | 4    | static method                        |
+  | METHOD | main              | void (String[])  | -    | 4    | unqualified alias for in-class calls |
+  +--------+-------------------+------------------+------+------+--------------------------------------+
+
+  Scope[2] method NestedIfElse.main                (depth 2, 1 symbol)
+  +-------+------+------------------+------+------+------------------+
+  | Kind  | Name | Type / Signature | Slot | Line | Details          |
+  +-------+------+------------------+------+------+------------------+
+  | PARAM | args | String[]         | 0    | 4    | method parameter |
+  +-------+------+------------------+------+------+------------------+
+
+  Scope[3] block                                   (depth 3, 1 symbol)
+  +------+-------+------------------+------+------+----------------+
+  | Kind | Name  | Type / Signature | Slot | Line | Details        |
+  +------+-------+------------------+------+------+----------------+
+  | VAR  | marks | int              | 1    | 5    | local variable |
+  +------+-------+------------------+------+------+----------------+
+
+  Totals: 5 symbols in 3 scopes
+          classes 1 | methods 2 | fields 0 | params 1 | vars 1
+          (1 unqualified method alias; they point at the same method declaration)

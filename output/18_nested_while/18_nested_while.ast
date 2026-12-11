@@ -1,0 +1,31 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public NestedWhile
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int row
+            |   `-- init: IntLiteral  1
+            `-- WhileStmt
+                |-- cond: BinaryExpr  <=
+                |   |-- left: Identifier  row
+                |   `-- right: IntLiteral  3
+                `-- body: Block
+                    |-- VarDecl  int col
+                    |   `-- init: IntLiteral  1
+                    |-- WhileStmt
+                    |   |-- cond: BinaryExpr  <=
+                    |   |   |-- left: Identifier  col
+                    |   |   `-- right: IntLiteral  2
+                    |   `-- body: Block
+                    |       |-- ExprStmt
+                    |       |   `-- MethodCall  println
+                    |       |       |-- object: FieldAccess  .out
+                    |       |       |   `-- object: Identifier  System
+                    |       |       `-- arg: Identifier  col
+                    |       `-- ExprStmt
+                    |           `-- UnaryExpr  post-++
+                    |               `-- operand: Identifier  col
+                    `-- ExprStmt
+                        `-- UnaryExpr  post-++
+                            `-- operand: Identifier  row

@@ -1,0 +1,67 @@
+Classfile /C:/Users/surpu/.gemini/antigravity/brain/69f703fb-13c6-4676-b417-320e872f619c/scratch/CS-Compiler-Mini-JVM-Control-Flow-Samples/CS-Compiler-Mini-JVM-Extended/output/IfOnly/IfOnly.class
+  Last modified 11-Dec-2026; size 392 bytes
+  SHA-256 checksum c139ae0344dde36556ac66a6c835e72fa509cab0c58cc82d403bf6b3da00ca92
+public class IfOnly
+  minor version: 0
+  major version: 52
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // IfOnly
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 0
+Constant pool:
+   #1 = Utf8               IfOnly
+   #2 = Class              #1             // IfOnly
+   #3 = Utf8               java/lang/Object
+   #4 = Class              #3             // java/lang/Object
+   #5 = Utf8               main
+   #6 = Utf8               ([Ljava/lang/String;)V
+   #7 = Utf8               java/lang/System
+   #8 = Class              #7             // java/lang/System
+   #9 = Utf8               out
+  #10 = Utf8               Ljava/io/PrintStream;
+  #11 = NameAndType        #9:#10         // out:Ljava/io/PrintStream;
+  #12 = Fieldref           #8.#11         // java/lang/System.out:Ljava/io/PrintStream;
+  #13 = Utf8               PASS
+  #14 = String             #13            // PASS
+  #15 = Utf8               java/io/PrintStream
+  #16 = Class              #15            // java/io/PrintStream
+  #17 = Utf8               println
+  #18 = Utf8               (Ljava/lang/String;)V
+  #19 = NameAndType        #17:#18        // println:(Ljava/lang/String;)V
+  #20 = Methodref          #16.#19        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #21 = Utf8               java/lang/Throwable
+  #22 = Class              #21            // java/lang/Throwable
+  #23 = Utf8               <init>
+  #24 = Utf8               ()V
+  #25 = NameAndType        #23:#24        // "<init>":()V
+  #26 = Methodref          #4.#25         // java/lang/Object."<init>":()V
+  #27 = Utf8               Code
+  #28 = Utf8               StackMapTable
+{
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=1
+         0: bipush        85
+         2: istore_1
+         3: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         6: ldc           #14                 // String PASS
+         8: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        11: return
+        12: athrow
+      StackMapTable: number_of_entries = 1
+        frame_type = 255 /* full_frame */
+          offset_delta = 12
+          locals = []
+          stack = [ class java/lang/Throwable ]
+
+  public IfOnly();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #26                 // Method java/lang/Object."<init>":()V
+         4: return
+}

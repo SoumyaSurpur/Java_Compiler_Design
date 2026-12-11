@@ -1,0 +1,52 @@
+COMPILERCS - QUICK START (Windows only)
+
+WHAT YOU NEED
+  1. Java JDK 17 or newer  (needs java, javac, javap on PATH)
+  2. Python 3              (tick "Add Python to PATH" during install)
+
+RUN A PROGRAM IN THE TERMINAL
+  Open PowerShell in this folder (the one containing javacc.exe) and run:
+
+    .\javacc.exe demo\MicroDemo.java
+
+  This prints all 7 phases and writes the generated .class file plus the
+  program output into output\MicroDemo\.
+
+RUN THE WEBSITE
+  Double-click start_web.bat
+  or run:  .\start_web.bat
+
+  Then open:  http://127.0.0.1:8000/
+
+  In the website, paste Java code and click a phase button:
+  1. Scanner, 2. Parser, 3. Semantic, 4. TAC, 5. Optimizer,
+  6. Bytecode, 7. Run, or Combined (all phases).
+
+IF PHASE 6 SHOWS AN ERROR OR NO .class IS CREATED
+  Run:
+
+    .\check_setup.bat
+
+  It prints your Java/Python versions, checks the files, runs the demo and
+  lists what was generated.
+  "UnsupportedClassVersionError" means the JDK is too old: install JDK 17+.
+
+IMPORTANT
+  This extended source package includes changes to the Mini JVM. Rebuild the
+  executables before testing the new logical/conditional features:
+
+    .\build.bat
+    .\javacc.exe samples\12_logical_nested.java
+
+  If PowerShell says a command is not recognized, put .\ before it.
+
+Folder must contain: javacc.exe, lib, tools, web, demo, samples.
+
+NEW FEATURE DEMO
+  samples\12_logical_nested.java demonstrates:
+    - &&, ||, ! and comparison operators
+    - if / else and nested if / else
+    - while with a nested if
+    - for with nested if / else
+  Expected output is saved in:
+    output\12_logical_nested\12_logical_nested.output

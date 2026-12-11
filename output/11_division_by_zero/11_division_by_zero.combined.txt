@@ -1,0 +1,41 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\11_division_by_zero.java
+  Main Class  : DivByZero
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 45 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 28 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 10 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 10 instructions
+                                  Optimization   : Constant Folding (0), Dead Code Eliminated (0)
+                                  Size Reduction : 0.0%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: FAILED (runtime error)
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+Exception in thread "main" java.lang.ArithmeticException: / by zero
+	at DivByZero.main(Unknown Source)
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/11_division_by_zero/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 11_division_by_zero.tokens
+  - AST Tree (ASCII)    : 11_division_by_zero.ast
+  - AST Tree (SVG image): 11_division_by_zero.ast.svg
+  - 53 BNF Conformance  : 11_division_by_zero.bnf
+  - Semantic Symbol Tbl : 11_division_by_zero.sem
+  - Three-Address Code  : 11_division_by_zero.ir
+  - Optimized TAC IR    : 11_division_by_zero.opt.ir
+  - Optimized IR for ASM: 11_division_by_zero.opt.tir
+  - Optimization Report : 11_division_by_zero.opt_report.txt
+  - JVM Binary Class    : DivByZero.class
+  - Bytecode Disassembly: DivByZero.bytecode
+  - Javap Output        : DivByZero.javap
+  - Runtime Output      : 11_division_by_zero.output
+  - Combined Report     : 11_division_by_zero.combined.txt
+================================================================================

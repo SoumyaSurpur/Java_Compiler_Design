@@ -1,0 +1,51 @@
+public class NestedFor {
+  public static void main(java.lang.String[]);
+    Code:
+       0: iconst_1
+       1: istore_2
+       2: iload_2
+       3: iconst_3
+       4: if_icmple     11
+       7: iconst_0
+       8: goto          12
+      11: iconst_1
+      12: istore_3
+      13: iload_3
+      14: ifeq          65
+      17: iconst_1
+      18: istore_1
+      19: iload_1
+      20: iconst_2
+      21: if_icmple     28
+      24: iconst_0
+      25: goto          29
+      28: iconst_1
+      29: istore        4
+      31: iload         4
+      33: ifeq          54
+      36: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      39: iload_1
+      40: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      43: iload_1
+      44: iconst_1
+      45: iadd
+      46: istore        5
+      48: iload         5
+      50: istore_1
+      51: goto          19
+      54: iload_2
+      55: iconst_1
+      56: iadd
+      57: istore        6
+      59: iload         6
+      61: istore_2
+      62: goto          2
+      65: return
+      66: athrow
+
+  public NestedFor();
+    Code:
+       0: aload_0
+       1: invokespecial #26                 // Method java/lang/Object."<init>":()V
+       4: return
+}

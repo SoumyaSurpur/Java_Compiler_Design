@@ -1,0 +1,45 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\18_nested_while.java
+  Main Class  : NestedWhile
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 60 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 29 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 22 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 22 instructions
+                                  Optimization   : Constant Folding (0), Dead Code Eliminated (0)
+                                  Size Reduction : 0.0%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+1
+2
+1
+2
+1
+2
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/18_nested_while/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 18_nested_while.tokens
+  - AST Tree (ASCII)    : 18_nested_while.ast
+  - AST Tree (SVG image): 18_nested_while.ast.svg
+  - 53 BNF Conformance  : 18_nested_while.bnf
+  - Semantic Symbol Tbl : 18_nested_while.sem
+  - Three-Address Code  : 18_nested_while.ir
+  - Optimized TAC IR    : 18_nested_while.opt.ir
+  - Optimized IR for ASM: 18_nested_while.opt.tir
+  - Optimization Report : 18_nested_while.opt_report.txt
+  - JVM Binary Class    : NestedWhile.class
+  - Bytecode Disassembly: NestedWhile.bytecode
+  - Javap Output        : NestedWhile.javap
+  - Runtime Output      : 18_nested_while.output
+  - Combined Report     : 18_nested_while.combined.txt
+================================================================================

@@ -1,0 +1,45 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\10_negative_values.java
+  Main Class  : NegativeValues
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 125 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 30 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 26 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 19 instructions
+                                  Optimization   : Constant Folding (7), Dead Code Eliminated (7)
+                                  Size Reduction : 26.9%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+-11
+-19
+-60
+-3
+-3
+11
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/10_negative_values/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 10_negative_values.tokens
+  - AST Tree (ASCII)    : 10_negative_values.ast
+  - AST Tree (SVG image): 10_negative_values.ast.svg
+  - 53 BNF Conformance  : 10_negative_values.bnf
+  - Semantic Symbol Tbl : 10_negative_values.sem
+  - Three-Address Code  : 10_negative_values.ir
+  - Optimized TAC IR    : 10_negative_values.opt.ir
+  - Optimized IR for ASM: 10_negative_values.opt.tir
+  - Optimization Report : 10_negative_values.opt_report.txt
+  - JVM Binary Class    : NegativeValues.class
+  - Bytecode Disassembly: NegativeValues.bytecode
+  - Javap Output        : NegativeValues.javap
+  - Runtime Output      : 10_negative_values.output
+  - Combined Report     : 10_negative_values.combined.txt
+================================================================================

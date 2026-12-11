@@ -1,0 +1,42 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples/09_parentheses.java
+  Main Class  : Parentheses
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 91 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 29 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 20 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 11 instructions
+                                  Optimization   : Constant Folding (9), Dead Code Eliminated (9)
+                                  Size Reduction : 45.0%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+30
+6
+12
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/09_parentheses/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 09_parentheses.tokens
+  - AST Tree (ASCII)    : 09_parentheses.ast
+  - AST Tree (SVG image): 09_parentheses.ast.svg
+  - 53 BNF Conformance  : 09_parentheses.bnf
+  - Semantic Symbol Tbl : 09_parentheses.sem
+  - Three-Address Code  : 09_parentheses.ir
+  - Optimized TAC IR    : 09_parentheses.opt.ir
+  - Optimized IR for ASM: 09_parentheses.opt.tir
+  - Optimization Report : 09_parentheses.opt_report.txt
+  - JVM Binary Class    : Parentheses.class
+  - Bytecode Disassembly: Parentheses.bytecode
+  - Javap Output        : Parentheses.javap
+  - Runtime Output      : 09_parentheses.output
+  - Combined Report     : 09_parentheses.combined.txt
+================================================================================

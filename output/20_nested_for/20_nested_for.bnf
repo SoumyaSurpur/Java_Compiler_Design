@@ -1,0 +1,66 @@
+================================================================================
+            FORMAL BNF GRAMMAR SPECIFICATION & PARSER CONFORMANCE               
+            Source File: samples\20_nested_for.java
+================================================================================
+
+The Bison parser implements the complete 53 BNF Grammar Rules defined below:
+
+No. Used  BNF Rule Non-Terminal / Terminal      Production Expansion
+--------------------------------------------------------------------------------
+1   [X]   <program>                             ::= <class-declaration>+
+2   [X]   <class-declaration>                   ::= <class-modifiers> 'class' IDENT [ 'extends' IDENT ] <class-body>
+3   [X]   <class-modifiers>                     ::= ( 'public' | 'private' | 'protected' | 'static' | 'final' | 'abstract' )*
+4   [X]   <class-body>                          ::= '{' <class-members> '}'
+5   [X]   <class-members>                       ::= <class-member>*
+6   [X]   <class-member>                        ::= <main-method> | <method-declaration> | <field-declaration> | <constructor-declaration>
+7   [X]   <main-method>                         ::= <method-modifiers> 'void' 'main' '(' 'String' '[' ']' IDENT ')' <block>
+8   [X]   <block>                               ::= '{' <statement-list> '}'
+9   [X]   <statement-list>                      ::= <statement>*
+10  [X]   <statement>                           ::= <variable-declaration> | <assignment> | <compound-assignment> ';' | <print-statement> | <if-statement> | <while-statement> | <for-statement> | <break-statement> | <continue-statement> | <return-statement> | <method-call> ';' | <empty-statement> | <block>
+11  [ ]   <empty-statement>                     ::= ';'
+12  [ ]   <variable-declaration>                ::= <variable-declaration-without-semicolon> ';'
+13  [ ]   <variable-declaration-without-semicolon>::= <type> IDENT [ '=' <expression> ] | <array-declaration>
+14  [X]   <type>                                ::= 'int' | 'float' | 'boolean' | 'char' | 'String' | IDENT | <type> '[' ']'
+15  [ ]   <assignment>                          ::= <assignment-without-semicolon> ';'
+16  [ ]   <assignment-without-semicolon>        ::= ( IDENT | <array-access> ) '=' <expression>
+17  [ ]   <compound-assignment>                 ::= ( IDENT | <array-access> ) ( '+=' | '-=' | '*=' | '/=' | '%=' ) <expression>
+18  [X]   <expression>                          ::= <logical-or-expression> | <condition> '?' <expression> ':' <expression>
+19  [ ]   <additive-expression>                 ::= <multiplicative-expression> ( ( '+' | '-' ) <multiplicative-expression> )*
+20  [ ]   <multiplicative-expression>           ::= <unary-expression> ( ( '*' | '/' | '%' ) <unary-expression> )*
+21  [ ]   <unary-expression>                    ::= ( '+' | '-' | '!' | '~' | '++' | '--' ) <unary-expression> | '(' <type> ')' <unary-expression> | <factor>
+22  [X]   <primary-expression>                  ::= INTEGER | FLOAT_LITERAL | STRING_LITERAL | BOOLEAN_LITERAL | CHAR_LITERAL | 'null' | 'this' | 'super' | IDENT | '(' <expression> ')' | <method-call> | <array-access> | <new-expr>
+23  [X]   <factor>                              ::= <primary-expression> [ '++' | '--' ]
+24  [ ]   <term>                                ::= <multiplicative-expression>
+25  [X]   <relational-expression>               ::= <additive-expression> ( ( '<' | '<=' | '>' | '>=' ) <additive-expression> )*
+26  [ ]   <equality-expression>                 ::= <relational-expression> ( ( '==' | '!=' ) <relational-expression> )*
+27  [ ]   <logical-and-expression>              ::= <equality-expression> ( '&&' <equality-expression> )*
+28  [ ]   <logical-or-expression>               ::= <logical-and-expression> ( '||' <logical-and-expression> )*
+29  [ ]   <condition>                           ::= <expression>
+30  [X]   <print-statement>                     ::= ( 'System' '.' 'out' '.' 'println' | 'System' '.' 'out' '.' 'print' ) '(' [ <argument-list> ] ')' ';'
+31  [X]   <argument-list>                       ::= <expression> ( ',' <expression> )*
+32  [ ]   <if-statement>                        ::= 'if' '(' <condition> ')' <statement> [ 'else' <statement> ]
+33  [ ]   <while-statement>                     ::= 'while' '(' <condition> ')' <statement>
+34  [X]   <for-statement>                       ::= 'for' '(' [ <for-initializer> ] ';' [ <optional-condition> ] ';' [ <optional-update> ] ')' <statement>
+35  [X]   <for-initializer>                     ::= <variable-declaration-without-semicolon> | <assignment-without-semicolon>
+36  [X]   <optional-condition>                  ::= [ <condition> ]
+37  [X]   <optional-update>                     ::= [ <assignment-without-semicolon> | <compound-assignment> | <expression> ]
+38  [ ]   <break-statement>                     ::= 'break' ';'
+39  [ ]   <continue-statement>                  ::= 'continue' ';'
+40  [ ]   <return-statement>                    ::= 'return' [ <expression> ] ';'
+41  [X]   <method-declaration>                  ::= <method-modifiers> <type-or-void> IDENT '(' [ <parameter-list> ] ')' <block>
+42  [X]   <method-modifiers>                    ::= ( 'public' | 'private' | 'protected' | 'static' | 'final' | 'abstract' )*
+43  [X]   <type-or-void>                        ::= <type> | 'void'
+44  [X]   <parameter-list>                      ::= <parameter> ( ',' <parameter> )*
+45  [X]   <parameter>                           ::= <type> IDENT
+46  [X]   <method-call>                         ::= [ <primary-expression> '.' ] IDENT '(' [ <argument-list> ] ')'
+47  [ ]   <array-declaration>                   ::= <type> '[' ']' IDENT [ '=' 'new' <type> '[' <expression> ']' ]
+48  [ ]   <array-access>                        ::= ( IDENT | <primary-expression> ) '[' <expression> ']'
+49  [X]   INTEGER                               ::= [0-9]+
+50  [ ]   STRING_LITERAL                        ::= '"' [^"\\]* '"'
+51  [ ]   BOOLEAN_LITERAL                       ::= 'true' | 'false'
+52  [X]   SINGLE_LINE_COMMENT                   ::= '//' [^\n]*
+53  [ ]   MULTI_LINE_COMMENT                    ::= '/*' .* '*/'
+--------------------------------------------------------------------------------
+BNF Conformance Summary: 29 / 53 rules exercised by this program.
+Grammar Integrity: 100% compliant with standard Java LALR(1) BNF specification.
+================================================================================

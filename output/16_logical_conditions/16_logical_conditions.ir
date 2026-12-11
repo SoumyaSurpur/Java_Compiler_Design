@@ -1,0 +1,27 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class LogicalConditions
+
+  .method LogicalConditions.main : (String[] args) -> void
+    age = 21
+    score = 78
+    t0 = age >= 18
+    t1 = score >= 50
+    t2 = t0 && t1
+    iffalse t2 goto L0
+    println "ELIGIBLE"
+L0:
+    t3 = age < 18
+    t4 = score < 35
+    t5 = t3 || t4
+    iffalse t5 goto L2
+    println "NOT ELIGIBLE"
+L2:
+    t6 = score == 0
+    t7 = !t6
+    iffalse t7 goto L4
+    println "SCORE EXISTS"
+L4:
+    return
+  .end method
+.end class

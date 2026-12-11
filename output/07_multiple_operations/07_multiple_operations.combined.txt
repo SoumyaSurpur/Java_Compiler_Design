@@ -1,0 +1,40 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples/07_multiple_operations.java
+  Main Class  : MultipleOperations
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 59 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 27 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 14 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 11 instructions
+                                  Optimization   : Constant Folding (3), Dead Code Eliminated (3)
+                                  Size Reduction : 21.4%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+120
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/07_multiple_operations/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 07_multiple_operations.tokens
+  - AST Tree (ASCII)    : 07_multiple_operations.ast
+  - AST Tree (SVG image): 07_multiple_operations.ast.svg
+  - 53 BNF Conformance  : 07_multiple_operations.bnf
+  - Semantic Symbol Tbl : 07_multiple_operations.sem
+  - Three-Address Code  : 07_multiple_operations.ir
+  - Optimized TAC IR    : 07_multiple_operations.opt.ir
+  - Optimized IR for ASM: 07_multiple_operations.opt.tir
+  - Optimization Report : 07_multiple_operations.opt_report.txt
+  - JVM Binary Class    : MultipleOperations.class
+  - Bytecode Disassembly: MultipleOperations.bytecode
+  - Javap Output        : MultipleOperations.javap
+  - Runtime Output      : 07_multiple_operations.output
+  - Combined Report     : 07_multiple_operations.combined.txt
+================================================================================

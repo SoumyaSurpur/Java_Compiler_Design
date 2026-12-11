@@ -1,0 +1,25 @@
+public class DivByZero {
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        42
+       2: istore_1
+       3: iconst_0
+       4: istore_2
+       5: bipush        42
+       7: iconst_0
+       8: idiv
+       9: istore        4
+      11: iload         4
+      13: istore_3
+      14: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      17: iload         4
+      19: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      22: return
+      23: athrow
+
+  public DivByZero();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: return
+}

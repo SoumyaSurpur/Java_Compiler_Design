@@ -1,0 +1,13 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class Multiplication
+
+  .method Multiplication.main : (String[] args) -> void
+    a = 12
+    b = 8
+    t0 = a * b
+    prod = t0
+    println prod
+    return
+  .end method
+.end class

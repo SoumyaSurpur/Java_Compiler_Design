@@ -1,0 +1,90 @@
+Classfile /C:/Users/surpu/.gemini/antigravity/brain/69f703fb-13c6-4676-b417-320e872f619c/scratch/CS-Compiler-Mini-JVM-Control-Flow-Samples/CS-Compiler-Mini-JVM-Extended/output/19_for_loop/ForLoop.class
+  Last modified 11-Dec-2026; size 399 bytes
+  SHA-256 checksum 3c4f667ab6d60a8200d22166e0227d57c48ef3c2be9db5fadcff8d5028a6edb7
+public class ForLoop
+  minor version: 0
+  major version: 52
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // ForLoop
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 0
+Constant pool:
+   #1 = Utf8               ForLoop
+   #2 = Class              #1             // ForLoop
+   #3 = Utf8               java/lang/Object
+   #4 = Class              #3             // java/lang/Object
+   #5 = Utf8               main
+   #6 = Utf8               ([Ljava/lang/String;)V
+   #7 = Utf8               java/lang/System
+   #8 = Class              #7             // java/lang/System
+   #9 = Utf8               out
+  #10 = Utf8               Ljava/io/PrintStream;
+  #11 = NameAndType        #9:#10         // out:Ljava/io/PrintStream;
+  #12 = Fieldref           #8.#11         // java/lang/System.out:Ljava/io/PrintStream;
+  #13 = Utf8               java/io/PrintStream
+  #14 = Class              #13            // java/io/PrintStream
+  #15 = Utf8               println
+  #16 = Utf8               (I)V
+  #17 = NameAndType        #15:#16        // println:(I)V
+  #18 = Methodref          #14.#17        // java/io/PrintStream.println:(I)V
+  #19 = Utf8               java/lang/Throwable
+  #20 = Class              #19            // java/lang/Throwable
+  #21 = Utf8               <init>
+  #22 = Utf8               ()V
+  #23 = NameAndType        #21:#22        // "<init>":()V
+  #24 = Methodref          #4.#23         // java/lang/Object."<init>":()V
+  #25 = Utf8               Code
+  #26 = Utf8               StackMapTable
+{
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=4, args_size=1
+         0: iconst_1
+         1: istore_1
+         2: iload_1
+         3: iconst_5
+         4: if_icmple     11
+         7: iconst_0
+         8: goto          12
+        11: iconst_1
+        12: istore_2
+        13: iload_2
+        14: ifeq          33
+        17: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        20: iload_1
+        21: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        24: iload_1
+        25: iconst_1
+        26: iadd
+        27: istore_3
+        28: iload_3
+        29: istore_1
+        30: goto          2
+        33: return
+        34: athrow
+      StackMapTable: number_of_entries = 5
+        frame_type = 252 /* append */
+          offset_delta = 2
+          locals = [ int ]
+        frame_type = 8 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 252 /* append */
+          offset_delta = 20
+          locals = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 0
+          locals = []
+          stack = [ class java/lang/Throwable ]
+
+  public ForLoop();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+         4: return
+}

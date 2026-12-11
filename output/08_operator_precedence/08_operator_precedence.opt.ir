@@ -1,0 +1,16 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class OperatorPrecedence
+
+  .method OperatorPrecedence.main : (String[] args) -> void
+    r1 = 20
+    r2 = 45
+    r3 = 22
+    r4 = 12
+    println 20
+    println 45
+    println 22
+    println 12
+    return
+  .end method
+.end class

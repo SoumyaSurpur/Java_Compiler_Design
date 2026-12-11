@@ -1,0 +1,17 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class IfElse
+
+  .method IfElse.main : (String[] args) -> void
+    number = 7
+    t0 = number % 2
+    t1 = t0 == 0
+    iffalse t1 goto L0
+    println "EVEN"
+    goto L1
+L0:
+    println "ODD"
+L1:
+    return
+  .end method
+.end class

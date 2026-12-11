@@ -1,0 +1,49 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public LogicalConditions
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int age
+            |   `-- init: IntLiteral  21
+            |-- VarDecl  int score
+            |   `-- init: IntLiteral  78
+            |-- IfStmt
+            |   |-- cond: BinaryExpr  &&
+            |   |   |-- left: BinaryExpr  >=
+            |   |   |   |-- left: Identifier  age
+            |   |   |   `-- right: IntLiteral  18
+            |   |   `-- right: BinaryExpr  >=
+            |   |       |-- left: Identifier  score
+            |   |       `-- right: IntLiteral  50
+            |   `-- then: Block
+            |       `-- ExprStmt
+            |           `-- MethodCall  println
+            |               |-- object: FieldAccess  .out
+            |               |   `-- object: Identifier  System
+            |               `-- arg: StringLiteral  "ELIGIBLE"
+            |-- IfStmt
+            |   |-- cond: BinaryExpr  ||
+            |   |   |-- left: BinaryExpr  <
+            |   |   |   |-- left: Identifier  age
+            |   |   |   `-- right: IntLiteral  18
+            |   |   `-- right: BinaryExpr  <
+            |   |       |-- left: Identifier  score
+            |   |       `-- right: IntLiteral  35
+            |   `-- then: Block
+            |       `-- ExprStmt
+            |           `-- MethodCall  println
+            |               |-- object: FieldAccess  .out
+            |               |   `-- object: Identifier  System
+            |               `-- arg: StringLiteral  "NOT ELIGIBLE"
+            `-- IfStmt
+                |-- cond: UnaryExpr  pre-!
+                |   `-- operand: BinaryExpr  ==
+                |       |-- left: Identifier  score
+                |       `-- right: IntLiteral  0
+                `-- then: Block
+                    `-- ExprStmt
+                        `-- MethodCall  println
+                            |-- object: FieldAccess  .out
+                            |   `-- object: Identifier  System
+                            `-- arg: StringLiteral  "SCORE EXISTS"

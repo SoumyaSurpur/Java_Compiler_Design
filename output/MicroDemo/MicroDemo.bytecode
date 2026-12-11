@@ -1,0 +1,21 @@
+public class MicroDemo {
+  public static void main(java.lang.String[]);
+    Code:
+       0: iconst_5
+       1: istore_1
+       2: iconst_3
+       3: istore_2
+       4: bipush        8
+       6: istore_3
+       7: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      10: bipush        8
+      12: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      15: return
+      16: athrow
+
+  public MicroDemo();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: return
+}

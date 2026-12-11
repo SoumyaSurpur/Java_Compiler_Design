@@ -1,0 +1,58 @@
+{
+  "format": "javacc-optimized-ir",
+  "version": 2,
+  "classes": [
+    {
+      "name": "MixedControlFlow",
+      "super": "",
+      "modifiers": ["public"],
+      "fields": [],
+      "methods": [
+        {
+          "name": "main",
+          "returnType": "void",
+          "modifiers": ["public", "static"],
+          "params": [{"name": "args", "type": "String[]"}],
+          "varTypes": {"args": "String[]", "i": "int", "j": "int", "t0": "boolean", "t1": "boolean", "t2": "boolean", "t3": "boolean", "t4": "boolean", "t5": "int", "t6": "boolean", "t7": "boolean", "t8": "int", "value": "int"},
+          "code": [
+            {"op": "ASSIGN", "result": "value", "arg1": "3", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "\"POSITIVE\"", "arg2": "", "resultType": "", "arg1Type": "String", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L1", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "\"ZERO OR NEGATIVE\"", "arg2": "", "resultType": "", "arg1Type": "String", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L1", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "ASSIGN", "result": "i", "arg1": "1", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L2", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LE", "result": "t1", "arg1": "i", "arg2": "3", "resultType": "boolean", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "IF_FALSE", "result": "L3", "arg1": "t1", "arg2": "", "resultType": "", "arg1Type": "boolean", "arg2Type": "", "line": 0},
+            {"op": "NE", "result": "t2", "arg1": "i", "arg2": "2", "resultType": "boolean", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "GT", "result": "t3", "arg1": "i", "arg2": "0", "resultType": "boolean", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "AND", "result": "t4", "arg1": "t2", "arg2": "t3", "resultType": "boolean", "arg1Type": "boolean", "arg2Type": "boolean", "line": 0},
+            {"op": "IF_FALSE", "result": "L4", "arg1": "t4", "arg2": "", "resultType": "", "arg1Type": "boolean", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "i", "arg2": "", "resultType": "", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L4", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "ADD", "result": "t5", "arg1": "i", "arg2": "1", "resultType": "int", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "ASSIGN", "result": "i", "arg1": "t5", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L2", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L3", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "ASSIGN", "result": "j", "arg1": "1", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L6", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LE", "result": "t6", "arg1": "j", "arg2": "3", "resultType": "boolean", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "IF_FALSE", "result": "L8", "arg1": "t6", "arg2": "", "resultType": "", "arg1Type": "boolean", "arg2Type": "", "line": 0},
+            {"op": "EQ", "result": "t7", "arg1": "j", "arg2": "3", "resultType": "boolean", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "IF_FALSE", "result": "L9", "arg1": "t7", "arg2": "", "resultType": "", "arg1Type": "boolean", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "\"FOR FINISHED\"", "arg2": "", "resultType": "", "arg1Type": "String", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L10", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L9", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "j", "arg2": "", "resultType": "", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L10", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "ADD", "result": "t8", "arg1": "j", "arg2": "1", "resultType": "int", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "ASSIGN", "result": "j", "arg1": "t8", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L6", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L8", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "RETURN_VOID", "result": "", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

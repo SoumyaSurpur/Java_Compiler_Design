@@ -1,0 +1,46 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class MixedControlFlow
+
+  .method MixedControlFlow.main : (String[] args) -> void
+    value = 3
+    t0 = value > 0
+    iffalse t0 goto L0
+    println "POSITIVE"
+    goto L1
+L0:
+    println "ZERO OR NEGATIVE"
+L1:
+    i = 1
+L2:
+    t1 = i <= 3
+    iffalse t1 goto L3
+    t2 = i != 2
+    t3 = i > 0
+    t4 = t2 && t3
+    iffalse t4 goto L4
+    println i
+L4:
+    t5 = i + 1
+    i = t5
+    goto L2
+L3:
+    j = 1
+L6:
+    t6 = j <= 3
+    iffalse t6 goto L8
+    t7 = j == 3
+    iffalse t7 goto L9
+    println "FOR FINISHED"
+    goto L10
+L9:
+    println j
+L10:
+L7:
+    t8 = j + 1
+    j = t8
+    goto L6
+L8:
+    return
+  .end method
+.end class

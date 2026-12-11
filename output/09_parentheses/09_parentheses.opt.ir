@@ -1,0 +1,14 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class Parentheses
+
+  .method Parentheses.main : (String[] args) -> void
+    r1 = 30
+    r2 = 6
+    r3 = 12
+    println 30
+    println 6
+    println 12
+    return
+  .end method
+.end class

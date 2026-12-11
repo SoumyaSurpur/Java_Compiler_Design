@@ -1,0 +1,32 @@
+{
+  "format": "javacc-optimized-ir",
+  "version": 2,
+  "classes": [
+    {
+      "name": "NestedIfElse",
+      "super": "",
+      "modifiers": ["public"],
+      "fields": [],
+      "methods": [
+        {
+          "name": "main",
+          "returnType": "void",
+          "modifiers": ["public", "static"],
+          "params": [{"name": "args", "type": "String[]"}],
+          "varTypes": {"args": "String[]", "marks": "int", "t0": "boolean", "t1": "boolean"},
+          "code": [
+            {"op": "ASSIGN", "result": "marks", "arg1": "82", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "\"DISTINCTION\"", "arg2": "", "resultType": "", "arg1Type": "String", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L3", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "\"PASS\"", "arg2": "", "resultType": "", "arg1Type": "String", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L3", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L1", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "\"FAIL\"", "arg2": "", "resultType": "", "arg1Type": "String", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L1", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "RETURN_VOID", "result": "", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

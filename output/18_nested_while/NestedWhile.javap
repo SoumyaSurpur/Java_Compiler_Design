@@ -1,0 +1,121 @@
+Classfile /C:/Users/surpu/.gemini/antigravity/brain/69f703fb-13c6-4676-b417-320e872f619c/scratch/CS-Compiler-Mini-JVM-Control-Flow-Samples/CS-Compiler-Mini-JVM-Extended/output/18_nested_while/NestedWhile.class
+  Last modified 11-Dec-2026; size 490 bytes
+  SHA-256 checksum 69af98ccfbe62f829acfbb635454bb23a703b4b28dcbee66515899ab273c582e
+public class NestedWhile
+  minor version: 0
+  major version: 52
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // NestedWhile
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 0
+Constant pool:
+   #1 = Utf8               NestedWhile
+   #2 = Class              #1             // NestedWhile
+   #3 = Utf8               java/lang/Object
+   #4 = Class              #3             // java/lang/Object
+   #5 = Utf8               main
+   #6 = Utf8               ([Ljava/lang/String;)V
+   #7 = Utf8               java/lang/System
+   #8 = Class              #7             // java/lang/System
+   #9 = Utf8               out
+  #10 = Utf8               Ljava/io/PrintStream;
+  #11 = NameAndType        #9:#10         // out:Ljava/io/PrintStream;
+  #12 = Fieldref           #8.#11         // java/lang/System.out:Ljava/io/PrintStream;
+  #13 = Utf8               java/io/PrintStream
+  #14 = Class              #13            // java/io/PrintStream
+  #15 = Utf8               println
+  #16 = Utf8               (I)V
+  #17 = NameAndType        #15:#16        // println:(I)V
+  #18 = Methodref          #14.#17        // java/io/PrintStream.println:(I)V
+  #19 = Utf8               [Ljava/lang/String;
+  #20 = Class              #19            // "[Ljava/lang/String;"
+  #21 = Utf8               java/lang/Throwable
+  #22 = Class              #21            // java/lang/Throwable
+  #23 = Utf8               <init>
+  #24 = Utf8               ()V
+  #25 = NameAndType        #23:#24        // "<init>":()V
+  #26 = Methodref          #4.#25         // java/lang/Object."<init>":()V
+  #27 = Utf8               Code
+  #28 = Utf8               StackMapTable
+{
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=7, args_size=1
+         0: iconst_1
+         1: istore_2
+         2: iload_2
+         3: iconst_3
+         4: if_icmple     11
+         7: iconst_0
+         8: goto          12
+        11: iconst_1
+        12: istore_3
+        13: iload_3
+        14: ifeq          65
+        17: iconst_1
+        18: istore_1
+        19: iload_1
+        20: iconst_2
+        21: if_icmple     28
+        24: iconst_0
+        25: goto          29
+        28: iconst_1
+        29: istore        4
+        31: iload         4
+        33: ifeq          54
+        36: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        39: iload_1
+        40: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        43: iload_1
+        44: iconst_1
+        45: iadd
+        46: istore        5
+        48: iload         5
+        50: istore_1
+        51: goto          19
+        54: iload_2
+        55: iconst_1
+        56: iadd
+        57: istore        6
+        59: iload         6
+        61: istore_2
+        62: goto          2
+        65: return
+        66: athrow
+      StackMapTable: number_of_entries = 9
+        frame_type = 253 /* append */
+          offset_delta = 2
+          locals = [ top, int ]
+        frame_type = 8 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 6
+          locals = [ class "[Ljava/lang/String;", int, int, int ]
+          stack = []
+        frame_type = 8 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 252 /* append */
+          offset_delta = 24
+          locals = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 10
+          locals = [ class "[Ljava/lang/String;", top, int, int ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 0
+          locals = []
+          stack = [ class java/lang/Throwable ]
+
+  public NestedWhile();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #26                 // Method java/lang/Object."<init>":()V
+         4: return
+}

@@ -1,0 +1,32 @@
+public class OperatorPrecedence {
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        20
+       2: istore_1
+       3: bipush        45
+       5: istore_2
+       6: bipush        22
+       8: istore_3
+       9: bipush        12
+      11: istore        4
+      13: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      16: bipush        20
+      18: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      21: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      24: bipush        45
+      26: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      29: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      32: bipush        22
+      34: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      37: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      40: bipush        12
+      42: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      45: return
+      46: athrow
+
+  public OperatorPrecedence();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: return
+}

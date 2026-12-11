@@ -1,0 +1,40 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\15_nested_if_else.java
+  Main Class  : NestedIfElse
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 73 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 30 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 19 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 13 instructions
+                                  Optimization   : Constant Folding (2), Dead Code Eliminated (4)
+                                  Size Reduction : 31.6%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+DISTINCTION
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/15_nested_if_else/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 15_nested_if_else.tokens
+  - AST Tree (ASCII)    : 15_nested_if_else.ast
+  - AST Tree (SVG image): 15_nested_if_else.ast.svg
+  - 53 BNF Conformance  : 15_nested_if_else.bnf
+  - Semantic Symbol Tbl : 15_nested_if_else.sem
+  - Three-Address Code  : 15_nested_if_else.ir
+  - Optimized TAC IR    : 15_nested_if_else.opt.ir
+  - Optimized IR for ASM: 15_nested_if_else.opt.tir
+  - Optimization Report : 15_nested_if_else.opt_report.txt
+  - JVM Binary Class    : NestedIfElse.class
+  - Bytecode Disassembly: NestedIfElse.bytecode
+  - Javap Output        : NestedIfElse.javap
+  - Runtime Output      : 15_nested_if_else.output
+  - Combined Report     : 15_nested_if_else.combined.txt
+================================================================================

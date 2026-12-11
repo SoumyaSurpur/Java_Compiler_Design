@@ -1,0 +1,17 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class WhileLoop
+
+  .method WhileLoop.main : (String[] args) -> void
+    i = 1
+L0:
+    t0 = i <= 5
+    iffalse t0 goto L1
+    println i
+    t1 = i + 1
+    i = t1
+    goto L0
+L1:
+    return
+  .end method
+.end class

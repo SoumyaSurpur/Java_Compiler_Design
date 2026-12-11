@@ -1,0 +1,13 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class Addition
+
+  .method Addition.main : (String[] args) -> void
+    a = 25
+    b = 17
+    t0 = a + b
+    sum = t0
+    println sum
+    return
+  .end method
+.end class

@@ -1,0 +1,41 @@
+{
+  "format": "javacc-optimized-ir",
+  "version": 2,
+  "classes": [
+    {
+      "name": "NestedFor",
+      "super": "",
+      "modifiers": ["public"],
+      "fields": [],
+      "methods": [
+        {
+          "name": "main",
+          "returnType": "void",
+          "modifiers": ["public", "static"],
+          "params": [{"name": "args", "type": "String[]"}],
+          "varTypes": {"args": "String[]", "col": "int", "row": "int", "t0": "boolean", "t1": "boolean", "t2": "int", "t3": "int"},
+          "code": [
+            {"op": "ASSIGN", "result": "row", "arg1": "1", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L0", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LE", "result": "t0", "arg1": "row", "arg2": "3", "resultType": "boolean", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "IF_FALSE", "result": "L2", "arg1": "t0", "arg2": "", "resultType": "", "arg1Type": "boolean", "arg2Type": "", "line": 0},
+            {"op": "ASSIGN", "result": "col", "arg1": "1", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L3", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LE", "result": "t1", "arg1": "col", "arg2": "2", "resultType": "boolean", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "IF_FALSE", "result": "L5", "arg1": "t1", "arg2": "", "resultType": "", "arg1Type": "boolean", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "col", "arg2": "", "resultType": "", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "ADD", "result": "t2", "arg1": "col", "arg2": "1", "resultType": "int", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "ASSIGN", "result": "col", "arg1": "t2", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L3", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L5", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "ADD", "result": "t3", "arg1": "row", "arg2": "1", "resultType": "int", "arg1Type": "int", "arg2Type": "int", "line": 0},
+            {"op": "ASSIGN", "result": "row", "arg1": "t3", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "GOTO", "result": "L0", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "LABEL", "result": "L2", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0},
+            {"op": "RETURN_VOID", "result": "", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

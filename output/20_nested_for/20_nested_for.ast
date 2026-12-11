@@ -1,0 +1,29 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public NestedFor
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            `-- ForStmt
+                |-- init: VarDecl  int row
+                |   `-- init: IntLiteral  1
+                |-- cond: BinaryExpr  <=
+                |   |-- left: Identifier  row
+                |   `-- right: IntLiteral  3
+                |-- update: UnaryExpr  post-++
+                |   `-- operand: Identifier  row
+                `-- body: Block
+                    `-- ForStmt
+                        |-- init: VarDecl  int col
+                        |   `-- init: IntLiteral  1
+                        |-- cond: BinaryExpr  <=
+                        |   |-- left: Identifier  col
+                        |   `-- right: IntLiteral  2
+                        |-- update: UnaryExpr  post-++
+                        |   `-- operand: Identifier  col
+                        `-- body: Block
+                            `-- ExprStmt
+                                `-- MethodCall  println
+                                    |-- object: FieldAccess  .out
+                                    |   `-- object: Identifier  System
+                                    `-- arg: Identifier  col

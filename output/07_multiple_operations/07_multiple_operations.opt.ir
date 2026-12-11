@@ -1,0 +1,14 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class MultipleOperations
+
+  .method MultipleOperations.main : (String[] args) -> void
+    a = 100
+    b = 25
+    c = 15
+    d = 10
+    result = 120
+    println 120
+    return
+  .end method
+.end class

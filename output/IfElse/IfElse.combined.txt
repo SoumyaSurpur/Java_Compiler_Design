@@ -1,0 +1,40 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : web_workspace/IfElse.java
+  Main Class  : IfElse
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 55 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 32 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 14 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 9 instructions
+                                  Optimization   : Constant Folding (2), Dead Code Eliminated (5)
+                                  Size Reduction : 35.7%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+ODD
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/IfElse/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : IfElse.tokens
+  - AST Tree (ASCII)    : IfElse.ast
+  - AST Tree (SVG image): IfElse.ast.svg
+  - 53 BNF Conformance  : IfElse.bnf
+  - Semantic Symbol Tbl : IfElse.sem
+  - Three-Address Code  : IfElse.ir
+  - Optimized TAC IR    : IfElse.opt.ir
+  - Optimized IR for ASM: IfElse.opt.tir
+  - Optimization Report : IfElse.opt_report.txt
+  - JVM Binary Class    : IfElse.class
+  - Bytecode Disassembly: IfElse.bytecode
+  - Javap Output        : IfElse.javap
+  - Runtime Output      : IfElse.output
+  - Combined Report     : IfElse.combined.txt
+================================================================================

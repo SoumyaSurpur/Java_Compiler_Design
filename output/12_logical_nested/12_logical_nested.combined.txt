@@ -1,0 +1,50 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\12_logical_nested.java
+  Main Class  : LogicalNested
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 253 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 38 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 73 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 69 instructions
+                                  Optimization   : Constant Folding (1), Dead Code Eliminated (2)
+                                  Size Reduction : 5.5%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+Float condition: true
+true
+true
+true
+Outer IF: true
+Nested IF: a is at least 10
+0
+i is one
+2
+nested for: zero
+nested for: two
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/12_logical_nested/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 12_logical_nested.tokens
+  - AST Tree (ASCII)    : 12_logical_nested.ast
+  - AST Tree (SVG image): 12_logical_nested.ast.svg
+  - 53 BNF Conformance  : 12_logical_nested.bnf
+  - Semantic Symbol Tbl : 12_logical_nested.sem
+  - Three-Address Code  : 12_logical_nested.ir
+  - Optimized TAC IR    : 12_logical_nested.opt.ir
+  - Optimized IR for ASM: 12_logical_nested.opt.tir
+  - Optimization Report : 12_logical_nested.opt_report.txt
+  - JVM Binary Class    : LogicalNested.class
+  - Bytecode Disassembly: LogicalNested.bytecode
+  - Javap Output        : LogicalNested.javap
+  - Runtime Output      : 12_logical_nested.output
+  - Combined Report     : 12_logical_nested.combined.txt
+================================================================================

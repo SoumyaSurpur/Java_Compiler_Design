@@ -1,0 +1,46 @@
+=== Token Stream for: web_workspace/Multiplication.java ===
+[Line 1] SINGLE_LINE_COMMENT : // Sample 03: Multiplication of Two Integers
+[Line 2] SINGLE_LINE_COMMENT : // Tests: bipush, iload, istore, imul, invokevirtual println
+[Line 3] PUBLIC : public
+[Line 3] CLASS : class
+[Line 3] IDENT : Multiplication
+[Line 3] LBRACE : {
+[Line 4] PUBLIC : public
+[Line 4] STATIC : static
+[Line 4] VOID : void
+[Line 4] IDENT : main
+[Line 4] LPAREN : (
+[Line 4] STRING_KW : String
+[Line 4] LBRACKET : [
+[Line 4] RBRACKET : ]
+[Line 4] IDENT : args
+[Line 4] RPAREN : )
+[Line 4] LBRACE : {
+[Line 5] INT : int
+[Line 5] IDENT : a
+[Line 5] ASSIGN : =
+[Line 5] INTEGER : 12
+[Line 5] SEMI : ;
+[Line 6] INT : int
+[Line 6] IDENT : b
+[Line 6] ASSIGN : =
+[Line 6] INTEGER : 8
+[Line 6] SEMI : ;
+[Line 7] INT : int
+[Line 7] IDENT : prod
+[Line 7] ASSIGN : =
+[Line 7] IDENT : a
+[Line 7] STAR : *
+[Line 7] IDENT : b
+[Line 7] SEMI : ;
+[Line 8] IDENT : System
+[Line 8] DOT : .
+[Line 8] IDENT : out
+[Line 8] DOT : .
+[Line 8] IDENT : println
+[Line 8] LPAREN : (
+[Line 8] IDENT : prod
+[Line 8] RPAREN : )
+[Line 8] SEMI : ;
+[Line 9] RBRACE : }
+[Line 10] RBRACE : }

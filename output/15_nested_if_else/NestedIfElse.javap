@@ -1,0 +1,105 @@
+Classfile /C:/Users/surpu/.gemini/antigravity/brain/69f703fb-13c6-4676-b417-320e872f619c/scratch/CS-Compiler-Mini-JVM-Control-Flow-Samples/CS-Compiler-Mini-JVM-Extended/output/15_nested_if_else/NestedIfElse.class
+  Last modified 11-Dec-2026; size 506 bytes
+  SHA-256 checksum 74a2239d986805557f3a603e992ed712b4e18e642b0964929ad0f35a16f2ea42
+public class NestedIfElse
+  minor version: 0
+  major version: 52
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // NestedIfElse
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 0
+Constant pool:
+   #1 = Utf8               NestedIfElse
+   #2 = Class              #1             // NestedIfElse
+   #3 = Utf8               java/lang/Object
+   #4 = Class              #3             // java/lang/Object
+   #5 = Utf8               main
+   #6 = Utf8               ([Ljava/lang/String;)V
+   #7 = Utf8               java/lang/System
+   #8 = Class              #7             // java/lang/System
+   #9 = Utf8               out
+  #10 = Utf8               Ljava/io/PrintStream;
+  #11 = NameAndType        #9:#10         // out:Ljava/io/PrintStream;
+  #12 = Fieldref           #8.#11         // java/lang/System.out:Ljava/io/PrintStream;
+  #13 = Utf8               DISTINCTION
+  #14 = String             #13            // DISTINCTION
+  #15 = Utf8               java/io/PrintStream
+  #16 = Class              #15            // java/io/PrintStream
+  #17 = Utf8               println
+  #18 = Utf8               (Ljava/lang/String;)V
+  #19 = NameAndType        #17:#18        // println:(Ljava/lang/String;)V
+  #20 = Methodref          #16.#19        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #21 = Utf8               PASS
+  #22 = String             #21            // PASS
+  #23 = Utf8               FAIL
+  #24 = String             #23            // FAIL
+  #25 = Utf8               java/lang/Throwable
+  #26 = Class              #25            // java/lang/Throwable
+  #27 = Utf8               [Ljava/lang/String;
+  #28 = Class              #27            // "[Ljava/lang/String;"
+  #29 = Utf8               <init>
+  #30 = Utf8               ()V
+  #31 = NameAndType        #29:#30        // "<init>":()V
+  #32 = Methodref          #4.#31         // java/lang/Object."<init>":()V
+  #33 = Utf8               Code
+  #34 = Utf8               StackMapTable
+{
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=1
+         0: bipush        82
+         2: istore_1
+         3: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         6: ldc           #14                 // String DISTINCTION
+         8: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        11: goto          22
+        14: nop
+        15: nop
+        16: nop
+        17: nop
+        18: nop
+        19: nop
+        20: nop
+        21: athrow
+        22: goto          33
+        25: nop
+        26: nop
+        27: nop
+        28: nop
+        29: nop
+        30: nop
+        31: nop
+        32: athrow
+        33: return
+        34: athrow
+      StackMapTable: number_of_entries = 5
+        frame_type = 255 /* full_frame */
+          offset_delta = 14
+          locals = []
+          stack = [ class java/lang/Throwable ]
+        frame_type = 253 /* append */
+          offset_delta = 7
+          locals = [ class "[Ljava/lang/String;", int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 2
+          locals = []
+          stack = [ class java/lang/Throwable ]
+        frame_type = 253 /* append */
+          offset_delta = 7
+          locals = [ class "[Ljava/lang/String;", int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 0
+          locals = []
+          stack = [ class java/lang/Throwable ]
+
+  public NestedIfElse();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #32                 // Method java/lang/Object."<init>":()V
+         4: return
+}

@@ -1,0 +1,72 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class LogicalNested
+
+  .method LogicalNested.main : (String[] args) -> void
+    a = 10
+    b = 5
+    i = 0
+    score = 2.5
+    println "Float condition: true"
+    t1 = a > b
+    t2 = b != 0
+    t3 = t1 && t2
+    println t3
+    t4 = a < b
+    t5 = b == 5
+    t6 = t4 || t5
+    println t6
+    t7 = a == b
+    t8 = !t7
+    println t8
+    t9 = a > b
+    t10 = b > 0
+    t11 = t9 && t10
+    iffalse t11 goto L2
+    println "Outer IF: true"
+    t12 = a >= 10
+    iffalse t12 goto L4
+    println "Nested IF: a is at least 10"
+    goto L5
+L4:
+    println "Nested ELSE"
+L5:
+    goto L3
+L2:
+    println "Outer ELSE"
+L3:
+L6:
+    t13 = i < 3
+    iffalse t13 goto L7
+    t14 = i == 1
+    iffalse t14 goto L8
+    println "i is one"
+    goto L9
+L8:
+    println i
+L9:
+    t15 = i + 1
+    i = t15
+    goto L6
+L7:
+    j = 0
+L10:
+    t16 = j < 3
+    iffalse t16 goto L12
+    t17 = j != 1
+    iffalse t17 goto L13
+    t18 = j == 0
+    iffalse t18 goto L15
+    println "nested for: zero"
+    goto L16
+L15:
+    println "nested for: two"
+L16:
+L13:
+    t19 = j + 1
+    j = t19
+    goto L10
+L12:
+    return
+  .end method
+.end class

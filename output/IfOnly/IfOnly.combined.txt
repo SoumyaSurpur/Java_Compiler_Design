@@ -1,0 +1,40 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\IfOnly.java
+  Main Class  : IfOnly
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 41 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 30 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 10 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 7 instructions
+                                  Optimization   : Constant Folding (1), Dead Code Eliminated (2)
+                                  Size Reduction : 30.0%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+PASS
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/IfOnly/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : IfOnly.tokens
+  - AST Tree (ASCII)    : IfOnly.ast
+  - AST Tree (SVG image): IfOnly.ast.svg
+  - 53 BNF Conformance  : IfOnly.bnf
+  - Semantic Symbol Tbl : IfOnly.sem
+  - Three-Address Code  : IfOnly.ir
+  - Optimized TAC IR    : IfOnly.opt.ir
+  - Optimized IR for ASM: IfOnly.opt.tir
+  - Optimization Report : IfOnly.opt_report.txt
+  - JVM Binary Class    : IfOnly.class
+  - Bytecode Disassembly: IfOnly.bytecode
+  - Javap Output        : IfOnly.javap
+  - Runtime Output      : IfOnly.output
+  - Combined Report     : IfOnly.combined.txt
+================================================================================

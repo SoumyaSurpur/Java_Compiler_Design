@@ -1,0 +1,13 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class IfOnly
+
+  .method IfOnly.main : (String[] args) -> void
+    marks = 85
+    t0 = marks >= 40
+    iffalse t0 goto L0
+    println "PASS"
+L0:
+    return
+  .end method
+.end class

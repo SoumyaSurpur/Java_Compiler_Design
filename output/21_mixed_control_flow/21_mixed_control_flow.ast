@@ -1,0 +1,73 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public MixedControlFlow
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int value
+            |   `-- init: IntLiteral  3
+            |-- IfStmt
+            |   |-- cond: BinaryExpr  >
+            |   |   |-- left: Identifier  value
+            |   |   `-- right: IntLiteral  0
+            |   |-- then: Block
+            |   |   `-- ExprStmt
+            |   |       `-- MethodCall  println
+            |   |           |-- object: FieldAccess  .out
+            |   |           |   `-- object: Identifier  System
+            |   |           `-- arg: StringLiteral  "POSITIVE"
+            |   `-- else: Block
+            |       `-- ExprStmt
+            |           `-- MethodCall  println
+            |               |-- object: FieldAccess  .out
+            |               |   `-- object: Identifier  System
+            |               `-- arg: StringLiteral  "ZERO OR NEGATIVE"
+            |-- VarDecl  int i
+            |   `-- init: IntLiteral  1
+            |-- WhileStmt
+            |   |-- cond: BinaryExpr  <=
+            |   |   |-- left: Identifier  i
+            |   |   `-- right: IntLiteral  3
+            |   `-- body: Block
+            |       |-- IfStmt
+            |       |   |-- cond: BinaryExpr  &&
+            |       |   |   |-- left: BinaryExpr  !=
+            |       |   |   |   |-- left: Identifier  i
+            |       |   |   |   `-- right: IntLiteral  2
+            |       |   |   `-- right: BinaryExpr  >
+            |       |   |       |-- left: Identifier  i
+            |       |   |       `-- right: IntLiteral  0
+            |       |   `-- then: Block
+            |       |       `-- ExprStmt
+            |       |           `-- MethodCall  println
+            |       |               |-- object: FieldAccess  .out
+            |       |               |   `-- object: Identifier  System
+            |       |               `-- arg: Identifier  i
+            |       `-- ExprStmt
+            |           `-- UnaryExpr  post-++
+            |               `-- operand: Identifier  i
+            `-- ForStmt
+                |-- init: VarDecl  int j
+                |   `-- init: IntLiteral  1
+                |-- cond: BinaryExpr  <=
+                |   |-- left: Identifier  j
+                |   `-- right: IntLiteral  3
+                |-- update: UnaryExpr  post-++
+                |   `-- operand: Identifier  j
+                `-- body: Block
+                    `-- IfStmt
+                        |-- cond: BinaryExpr  ==
+                        |   |-- left: Identifier  j
+                        |   `-- right: IntLiteral  3
+                        |-- then: Block
+                        |   `-- ExprStmt
+                        |       `-- MethodCall  println
+                        |           |-- object: FieldAccess  .out
+                        |           |   `-- object: Identifier  System
+                        |           `-- arg: StringLiteral  "FOR FINISHED"
+                        `-- else: Block
+                            `-- ExprStmt
+                                `-- MethodCall  println
+                                    |-- object: FieldAccess  .out
+                                    |   `-- object: Identifier  System
+                                    `-- arg: Identifier  j

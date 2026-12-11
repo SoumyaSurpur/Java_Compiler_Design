@@ -1,0 +1,35 @@
+public class NestedIfElse {
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        82
+       2: istore_1
+       3: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       6: ldc           #14                 // String DISTINCTION
+       8: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      11: goto          22
+      14: nop
+      15: nop
+      16: nop
+      17: nop
+      18: nop
+      19: nop
+      20: nop
+      21: athrow
+      22: goto          33
+      25: nop
+      26: nop
+      27: nop
+      28: nop
+      29: nop
+      30: nop
+      31: nop
+      32: athrow
+      33: return
+      34: athrow
+
+  public NestedIfElse();
+    Code:
+       0: aload_0
+       1: invokespecial #32                 // Method java/lang/Object."<init>":()V
+       4: return
+}

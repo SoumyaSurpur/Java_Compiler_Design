@@ -1,0 +1,26 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public IfElse
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int number
+            |   `-- init: IntLiteral  7
+            `-- IfStmt
+                |-- cond: BinaryExpr  ==
+                |   |-- left: BinaryExpr  %
+                |   |   |-- left: Identifier  number
+                |   |   `-- right: IntLiteral  2
+                |   `-- right: IntLiteral  0
+                |-- then: Block
+                |   `-- ExprStmt
+                |       `-- MethodCall  println
+                |           |-- object: FieldAccess  .out
+                |           |   `-- object: Identifier  System
+                |           `-- arg: StringLiteral  "EVEN"
+                `-- else: Block
+                    `-- ExprStmt
+                        `-- MethodCall  println
+                            |-- object: FieldAccess  .out
+                            |   `-- object: Identifier  System
+                            `-- arg: StringLiteral  "ODD"

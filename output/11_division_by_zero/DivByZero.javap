@@ -1,0 +1,73 @@
+Classfile /C:/Users/surpu/.gemini/antigravity/brain/69f703fb-13c6-4676-b417-320e872f619c/scratch/CS-Compiler-Mini-JVM-Control-Flow-Samples/CS-Compiler-Mini-JVM-Extended/output/11_division_by_zero/DivByZero.class
+  Last modified 11-Dec-2026; size 379 bytes
+  SHA-256 checksum 2247682b90495412e18f04cbb44b61aa1c967aa7adc9b8890c231af7e2783bdc
+public class DivByZero
+  minor version: 0
+  major version: 52
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // DivByZero
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 0
+Constant pool:
+   #1 = Utf8               DivByZero
+   #2 = Class              #1             // DivByZero
+   #3 = Utf8               java/lang/Object
+   #4 = Class              #3             // java/lang/Object
+   #5 = Utf8               main
+   #6 = Utf8               ([Ljava/lang/String;)V
+   #7 = Utf8               java/lang/System
+   #8 = Class              #7             // java/lang/System
+   #9 = Utf8               out
+  #10 = Utf8               Ljava/io/PrintStream;
+  #11 = NameAndType        #9:#10         // out:Ljava/io/PrintStream;
+  #12 = Fieldref           #8.#11         // java/lang/System.out:Ljava/io/PrintStream;
+  #13 = Utf8               java/io/PrintStream
+  #14 = Class              #13            // java/io/PrintStream
+  #15 = Utf8               println
+  #16 = Utf8               (I)V
+  #17 = NameAndType        #15:#16        // println:(I)V
+  #18 = Methodref          #14.#17        // java/io/PrintStream.println:(I)V
+  #19 = Utf8               java/lang/Throwable
+  #20 = Class              #19            // java/lang/Throwable
+  #21 = Utf8               <init>
+  #22 = Utf8               ()V
+  #23 = NameAndType        #21:#22        // "<init>":()V
+  #24 = Methodref          #4.#23         // java/lang/Object."<init>":()V
+  #25 = Utf8               Code
+  #26 = Utf8               StackMapTable
+{
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=5, args_size=1
+         0: bipush        42
+         2: istore_1
+         3: iconst_0
+         4: istore_2
+         5: bipush        42
+         7: iconst_0
+         8: idiv
+         9: istore        4
+        11: iload         4
+        13: istore_3
+        14: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        17: iload         4
+        19: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        22: return
+        23: athrow
+      StackMapTable: number_of_entries = 1
+        frame_type = 255 /* full_frame */
+          offset_delta = 23
+          locals = []
+          stack = [ class java/lang/Throwable ]
+
+  public DivByZero();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+         4: return
+}

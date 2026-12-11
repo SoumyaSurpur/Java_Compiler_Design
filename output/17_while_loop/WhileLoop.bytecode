@@ -1,0 +1,33 @@
+public class WhileLoop {
+  public static void main(java.lang.String[]);
+    Code:
+       0: iconst_1
+       1: istore_1
+       2: iload_1
+       3: iconst_5
+       4: if_icmple     11
+       7: iconst_0
+       8: goto          12
+      11: iconst_1
+      12: istore_2
+      13: iload_2
+      14: ifeq          33
+      17: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      20: iload_1
+      21: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      24: iload_1
+      25: iconst_1
+      26: iadd
+      27: istore_3
+      28: iload_3
+      29: istore_1
+      30: goto          2
+      33: return
+      34: athrow
+
+  public WhileLoop();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: return
+}

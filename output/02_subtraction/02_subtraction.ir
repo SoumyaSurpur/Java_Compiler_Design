@@ -1,0 +1,13 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class Subtraction
+
+  .method Subtraction.main : (String[] args) -> void
+    a = 50
+    b = 18
+    t0 = a - b
+    diff = t0
+    println diff
+    return
+  .end method
+.end class

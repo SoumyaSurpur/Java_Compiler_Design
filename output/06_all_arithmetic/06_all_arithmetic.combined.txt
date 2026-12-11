@@ -1,0 +1,44 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\06_all_arithmetic.java
+  Main Class  : AllArithmetic
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 110 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 29 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 22 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 17 instructions
+                                  Optimization   : Constant Folding (5), Dead Code Eliminated (5)
+                                  Size Reduction : 22.7%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+15
+5
+50
+2
+0
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/06_all_arithmetic/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 06_all_arithmetic.tokens
+  - AST Tree (ASCII)    : 06_all_arithmetic.ast
+  - AST Tree (SVG image): 06_all_arithmetic.ast.svg
+  - 53 BNF Conformance  : 06_all_arithmetic.bnf
+  - Semantic Symbol Tbl : 06_all_arithmetic.sem
+  - Three-Address Code  : 06_all_arithmetic.ir
+  - Optimized TAC IR    : 06_all_arithmetic.opt.ir
+  - Optimized IR for ASM: 06_all_arithmetic.opt.tir
+  - Optimization Report : 06_all_arithmetic.opt_report.txt
+  - JVM Binary Class    : AllArithmetic.class
+  - Bytecode Disassembly: AllArithmetic.bytecode
+  - Javap Output        : AllArithmetic.javap
+  - Runtime Output      : 06_all_arithmetic.output
+  - Combined Report     : 06_all_arithmetic.combined.txt
+================================================================================

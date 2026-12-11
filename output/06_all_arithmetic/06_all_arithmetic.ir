@@ -1,0 +1,25 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class AllArithmetic
+
+  .method AllArithmetic.main : (String[] args) -> void
+    a = 10
+    b = 5
+    t0 = a + b
+    c = t0
+    t1 = a - b
+    d = t1
+    t2 = a * b
+    e = t2
+    t3 = a / b
+    f = t3
+    t4 = a % b
+    g = t4
+    println c
+    println d
+    println e
+    println f
+    println g
+    return
+  .end method
+.end class

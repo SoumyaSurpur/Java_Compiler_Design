@@ -1,0 +1,64 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public NegativeValues
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int a
+            |   `-- init: UnaryExpr  pre--
+            |       `-- operand: IntLiteral  15
+            |-- VarDecl  int b
+            |   `-- init: IntLiteral  4
+            |-- VarDecl  int sum
+            |   `-- init: BinaryExpr  +
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int diff
+            |   `-- init: BinaryExpr  -
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int prod
+            |   `-- init: BinaryExpr  *
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int quot
+            |   `-- init: BinaryExpr  /
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int rem
+            |   `-- init: BinaryExpr  %
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int neg
+            |   `-- init: UnaryExpr  pre--
+            |       `-- operand: Identifier  sum
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  sum
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  diff
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  prod
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  quot
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  rem
+            `-- ExprStmt
+                `-- MethodCall  println
+                    |-- object: FieldAccess  .out
+                    |   `-- object: Identifier  System
+                    `-- arg: Identifier  neg

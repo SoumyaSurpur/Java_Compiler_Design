@@ -1,0 +1,12 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class MicroDemo
+
+  .method MicroDemo.main : (String[] args) -> void
+    a = 5
+    b = 3
+    sum = 8
+    println 8
+    return
+  .end method
+.end class

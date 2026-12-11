@@ -1,0 +1,21 @@
+public class Addition {
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        25
+       2: istore_1
+       3: bipush        17
+       5: istore_2
+       6: bipush        42
+       8: istore_3
+       9: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      12: bipush        42
+      14: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      17: return
+      18: athrow
+
+  public Addition();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: return
+}

@@ -1,0 +1,27 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class NestedFor
+
+  .method NestedFor.main : (String[] args) -> void
+    row = 1
+L0:
+    t0 = row <= 3
+    iffalse t0 goto L2
+    col = 1
+L3:
+    t1 = col <= 2
+    iffalse t1 goto L5
+    println col
+L4:
+    t2 = col + 1
+    col = t2
+    goto L3
+L5:
+L1:
+    t3 = row + 1
+    row = t3
+    goto L0
+L2:
+    return
+  .end method
+.end class

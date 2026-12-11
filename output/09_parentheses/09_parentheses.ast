@@ -1,0 +1,45 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public Parentheses
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int r1
+            |   `-- init: BinaryExpr  *
+            |       |-- left: BinaryExpr  +
+            |       |   |-- left: IntLiteral  10
+            |       |   `-- right: IntLiteral  5
+            |       `-- right: IntLiteral  2
+            |-- VarDecl  int r2
+            |   `-- init: BinaryExpr  /
+            |       |-- left: BinaryExpr  -
+            |       |   |-- left: IntLiteral  50
+            |       |   `-- right: IntLiteral  20
+            |       `-- right: BinaryExpr  +
+            |           |-- left: IntLiteral  2
+            |           `-- right: IntLiteral  3
+            |-- VarDecl  int r3
+            |   `-- init: BinaryExpr  /
+            |       |-- left: BinaryExpr  *
+            |       |   |-- left: BinaryExpr  +
+            |       |   |   |-- left: IntLiteral  10
+            |       |   |   `-- right: IntLiteral  2
+            |       |   `-- right: BinaryExpr  -
+            |       |       |-- left: IntLiteral  8
+            |       |       `-- right: IntLiteral  3
+            |       `-- right: IntLiteral  5
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  r1
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  r2
+            `-- ExprStmt
+                `-- MethodCall  println
+                    |-- object: FieldAccess  .out
+                    |   `-- object: Identifier  System
+                    `-- arg: Identifier  r3

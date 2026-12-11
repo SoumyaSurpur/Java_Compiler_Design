@@ -1,0 +1,55 @@
+=== Abstract Syntax Tree ===
+Program  1 class
+`-- class: ClassDecl  public AllArithmetic
+    `-- method: MethodDecl  public static void main(String[] args)
+        |-- param: Param  String[] args
+        `-- body: Block
+            |-- VarDecl  int a
+            |   `-- init: IntLiteral  10
+            |-- VarDecl  int b
+            |   `-- init: IntLiteral  5
+            |-- VarDecl  int c
+            |   `-- init: BinaryExpr  +
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int d
+            |   `-- init: BinaryExpr  -
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int e
+            |   `-- init: BinaryExpr  *
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int f
+            |   `-- init: BinaryExpr  /
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- VarDecl  int g
+            |   `-- init: BinaryExpr  %
+            |       |-- left: Identifier  a
+            |       `-- right: Identifier  b
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  c
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  d
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  e
+            |-- ExprStmt
+            |   `-- MethodCall  println
+            |       |-- object: FieldAccess  .out
+            |       |   `-- object: Identifier  System
+            |       `-- arg: Identifier  f
+            `-- ExprStmt
+                `-- MethodCall  println
+                    |-- object: FieldAccess  .out
+                    |   `-- object: Identifier  System
+                    `-- arg: Identifier  g

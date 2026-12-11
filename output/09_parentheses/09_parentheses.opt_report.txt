@@ -1,0 +1,59 @@
+================================================================================
+                 PHASE 5: IR OPTIMIZATION REPORT                                
+      Techniques: Constant Folding, Constant Propagation, Copy Propagation,     
+                  Common Subexpression Elimination & Dead Code Elimination      
+================================================================================
+
+1. SUMMARY METRICS:
+--------------------------------------------------------------------------------
+  Initial IR Instructions     : 20
+  Optimized IR Instructions   : 11
+  Instructions Eliminated     : 9
+  Code Size Reduction         : 45.0%
+  Total Optimization Passes   : 2
+
+2. TRANSFORMATION BREAKDOWN:
+--------------------------------------------------------------------------------
+  Constant Folding Operations : 9
+  Constant Value Propagations : 12
+  Copy Propagations           : 0
+  Common Subexpressions Elim  : 0
+  Dead Branches Eliminated    : 0
+  Unreachable Code Eliminated : 0
+  Dead Store Temporaries Freed: 9
+  Unreferenced Labels Pruned  : 0
+
+3. DETAILED TRANSFORMATION LOG:
+--------------------------------------------------------------------------------
+  [Pass 1][Constant Fold] t0 = 10 [op] 5  -->  15
+  [Pass 1][Constant Prop] Substituted t0 = 15 in instruction t1
+  [Pass 1][Constant Fold] t1 = 15 [op] 2  -->  30
+  [Pass 1][Constant Prop] Substituted t1 = 30 in instruction r1
+  [Pass 1][Constant Fold] t2 = 50 [op] 20  -->  30
+  [Pass 1][Constant Fold] t3 = 2 [op] 3  -->  5
+  [Pass 1][Constant Prop] Substituted t2 = 30 in instruction t4
+  [Pass 1][Constant Prop] Substituted t3 = 5 in instruction t4
+  [Pass 1][Constant Fold] t4 = 30 [op] 5  -->  6
+  [Pass 1][Constant Prop] Substituted t4 = 6 in instruction r2
+  [Pass 1][Constant Fold] t5 = 10 [op] 2  -->  12
+  [Pass 1][Constant Fold] t6 = 8 [op] 3  -->  5
+  [Pass 1][Constant Prop] Substituted t5 = 12 in instruction t7
+  [Pass 1][Constant Prop] Substituted t6 = 5 in instruction t7
+  [Pass 1][Constant Fold] t7 = 12 [op] 5  -->  60
+  [Pass 1][Constant Prop] Substituted t7 = 60 in instruction t8
+  [Pass 1][Constant Fold] t8 = 60 [op] 5  -->  12
+  [Pass 1][Constant Prop] Substituted t8 = 12 in instruction r3
+  [Pass 1][Constant Prop] Substituted r1 = 30 in instruction 
+  [Pass 1][Constant Prop] Substituted r2 = 6 in instruction 
+  [Pass 1][Constant Prop] Substituted r3 = 12 in instruction 
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t0 = 15
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t1 = 30
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t2 = 30
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t3 = 5
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t4 = 6
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t5 = 12
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t6 = 5
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t7 = 60
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t8 = 12
+
+================================================================================

@@ -1,0 +1,43 @@
+================================================================================
+                COMBINED COMPILATION PIPELINE REPORT                            
+  Source File : samples\08_operator_precedence.java
+  Main Class  : OperatorPrecedence
+================================================================================
+
+PHASE-WISE RESULTS SUMMARY:
+--------------------------------------------------------------------------------
+  [Phase 1: Lexical Analysis]     Tokens Count   : 93 (SUCCESS)
+  [Phase 2: Syntax & BNF Parser]  BNF Rules Used : 29 / 53 (CONFORMANT)
+  [Phase 3: Semantic Analysis]    Type Check     : PASSED (0 Errors)
+  [Phase 4: IR Generation]        Initial TAC    : 22 instructions
+  [Phase 5: IR Optimization]      Optimized TAC  : 13 instructions
+                                  Optimization   : Constant Folding (9), Dead Code Eliminated (9)
+                                  Size Reduction : 40.9%
+  [Phase 6: Bytecode Generation]  Classes Built  : 1 (.class + .bytecode + .javap) via Java + ASM
+  [Phase 7: Program Execution]    Mini JVM Status: SUCCESS
+
+RUNTIME EXECUTION OUTPUT:
+--------------------------------------------------------------------------------
+20
+45
+22
+12
+--------------------------------------------------------------------------------
+
+GENERATED ARTIFACTS IN output/08_operator_precedence/:
+--------------------------------------------------------------------------------
+  - Tokens Stream       : 08_operator_precedence.tokens
+  - AST Tree (ASCII)    : 08_operator_precedence.ast
+  - AST Tree (SVG image): 08_operator_precedence.ast.svg
+  - 53 BNF Conformance  : 08_operator_precedence.bnf
+  - Semantic Symbol Tbl : 08_operator_precedence.sem
+  - Three-Address Code  : 08_operator_precedence.ir
+  - Optimized TAC IR    : 08_operator_precedence.opt.ir
+  - Optimized IR for ASM: 08_operator_precedence.opt.tir
+  - Optimization Report : 08_operator_precedence.opt_report.txt
+  - JVM Binary Class    : OperatorPrecedence.class
+  - Bytecode Disassembly: OperatorPrecedence.bytecode
+  - Javap Output        : OperatorPrecedence.javap
+  - Runtime Output      : 08_operator_precedence.output
+  - Combined Report     : 08_operator_precedence.combined.txt
+================================================================================

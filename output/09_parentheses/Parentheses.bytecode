@@ -1,0 +1,27 @@
+public class Parentheses {
+  public static void main(java.lang.String[]);
+    Code:
+       0: bipush        30
+       2: istore_1
+       3: bipush        6
+       5: istore_2
+       6: bipush        12
+       8: istore_3
+       9: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      12: bipush        30
+      14: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      17: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      20: bipush        6
+      22: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      25: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      28: bipush        12
+      30: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+      33: return
+      34: athrow
+
+  public Parentheses();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: return
+}

@@ -1,0 +1,29 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class NegativeValues
+
+  .method NegativeValues.main : (String[] args) -> void
+    t0 = -15
+    a = t0
+    b = 4
+    t1 = a + b
+    sum = t1
+    t2 = a - b
+    diff = t2
+    t3 = a * b
+    prod = t3
+    t4 = a / b
+    quot = t4
+    t5 = a % b
+    rem = t5
+    t6 = -sum
+    neg = t6
+    println sum
+    println diff
+    println prod
+    println quot
+    println rem
+    println neg
+    return
+  .end method
+.end class

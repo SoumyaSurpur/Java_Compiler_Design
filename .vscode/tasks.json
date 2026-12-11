@@ -1,0 +1,61 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compiler: run demo (all phases)",
+      "detail": "Runs demo\\MicroDemo.java and prints every phase in this terminal.",
+      "type": "shell",
+      "command": "${workspaceFolder}\\javacc.exe",
+      "args": ["demo\\MicroDemo.java"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Compiler: run current Java file",
+      "detail": "Compiles the file open in the editor and prints every phase.",
+      "type": "shell",
+      "command": "${workspaceFolder}\\javacc.exe",
+      "args": ["${file}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Compiler: run all samples",
+      "detail": "Runs run_all.bat and prints the pass/fail summary.",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "run_all.bat"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Web: start UI",
+      "detail": "Starts the local web server and opens http://127.0.0.1:8000/.",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "start_web.bat"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

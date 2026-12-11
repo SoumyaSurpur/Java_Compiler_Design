@@ -1,0 +1,45 @@
+=== Token Stream for: samples\19_for_loop.java ===
+[Line 1] SINGLE_LINE_COMMENT : // Sample 19: for loop
+[Line 2] SINGLE_LINE_COMMENT : // Demonstrates: initialization; condition; update in one statement
+[Line 3] PUBLIC : public
+[Line 3] CLASS : class
+[Line 3] IDENT : ForLoop
+[Line 3] LBRACE : {
+[Line 4] PUBLIC : public
+[Line 4] STATIC : static
+[Line 4] VOID : void
+[Line 4] IDENT : main
+[Line 4] LPAREN : (
+[Line 4] STRING_KW : String
+[Line 4] LBRACKET : [
+[Line 4] RBRACKET : ]
+[Line 4] IDENT : args
+[Line 4] RPAREN : )
+[Line 4] LBRACE : {
+[Line 5] FOR : for
+[Line 5] LPAREN : (
+[Line 5] INT : int
+[Line 5] IDENT : i
+[Line 5] ASSIGN : =
+[Line 5] INTEGER : 1
+[Line 5] SEMI : ;
+[Line 5] IDENT : i
+[Line 5] LE : <=
+[Line 5] INTEGER : 5
+[Line 5] SEMI : ;
+[Line 5] IDENT : i
+[Line 5] INC : ++
+[Line 5] RPAREN : )
+[Line 5] LBRACE : {
+[Line 6] IDENT : System
+[Line 6] DOT : .
+[Line 6] IDENT : out
+[Line 6] DOT : .
+[Line 6] IDENT : println
+[Line 6] LPAREN : (
+[Line 6] IDENT : i
+[Line 6] RPAREN : )
+[Line 6] SEMI : ;
+[Line 7] RBRACE : }
+[Line 8] RBRACE : }
+[Line 9] RBRACE : }

@@ -1,0 +1,43 @@
+================================================================================
+                 PHASE 5: IR OPTIMIZATION REPORT                                
+      Techniques: Constant Folding, Constant Propagation, Copy Propagation,     
+                  Common Subexpression Elimination & Dead Code Elimination      
+================================================================================
+
+1. SUMMARY METRICS:
+--------------------------------------------------------------------------------
+  Initial IR Instructions     : 14
+  Optimized IR Instructions   : 11
+  Instructions Eliminated     : 3
+  Code Size Reduction         : 21.4%
+  Total Optimization Passes   : 2
+
+2. TRANSFORMATION BREAKDOWN:
+--------------------------------------------------------------------------------
+  Constant Folding Operations : 3
+  Constant Value Propagations : 8
+  Copy Propagations           : 0
+  Common Subexpressions Elim  : 0
+  Dead Branches Eliminated    : 0
+  Unreachable Code Eliminated : 0
+  Dead Store Temporaries Freed: 3
+  Unreferenced Labels Pruned  : 0
+
+3. DETAILED TRANSFORMATION LOG:
+--------------------------------------------------------------------------------
+  [Pass 1][Constant Prop] Substituted a = 100 in instruction t0
+  [Pass 1][Constant Prop] Substituted b = 25 in instruction t0
+  [Pass 1][Constant Fold] t0 = 100 [op] 25  -->  125
+  [Pass 1][Constant Prop] Substituted t0 = 125 in instruction t1
+  [Pass 1][Constant Prop] Substituted c = 15 in instruction t1
+  [Pass 1][Constant Fold] t1 = 125 [op] 15  -->  110
+  [Pass 1][Constant Prop] Substituted t1 = 110 in instruction t2
+  [Pass 1][Constant Prop] Substituted d = 10 in instruction t2
+  [Pass 1][Constant Fold] t2 = 110 [op] 10  -->  120
+  [Pass 1][Constant Prop] Substituted t2 = 120 in instruction result
+  [Pass 1][Constant Prop] Substituted result = 120 in instruction 
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t0 = 125
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t1 = 110
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t2 = 120
+
+================================================================================

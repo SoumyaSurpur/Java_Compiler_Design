@@ -1,0 +1,30 @@
+{
+  "format": "javacc-optimized-ir",
+  "version": 2,
+  "classes": [
+    {
+      "name": "Parentheses",
+      "super": "",
+      "modifiers": ["public"],
+      "fields": [],
+      "methods": [
+        {
+          "name": "main",
+          "returnType": "void",
+          "modifiers": ["public", "static"],
+          "params": [{"name": "args", "type": "String[]"}],
+          "varTypes": {"args": "String[]", "r1": "int", "r2": "int", "r3": "int", "t0": "int", "t1": "int", "t2": "int", "t3": "int", "t4": "int", "t5": "int", "t6": "int", "t7": "int", "t8": "int"},
+          "code": [
+            {"op": "ASSIGN", "result": "r1", "arg1": "30", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "ASSIGN", "result": "r2", "arg1": "6", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "ASSIGN", "result": "r3", "arg1": "12", "arg2": "", "resultType": "int", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "30", "arg2": "", "resultType": "", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "6", "arg2": "", "resultType": "", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "PRINTLN", "result": "", "arg1": "12", "arg2": "", "resultType": "", "arg1Type": "int", "arg2Type": "", "line": 0},
+            {"op": "RETURN_VOID", "result": "", "arg1": "", "arg2": "", "resultType": "", "arg1Type": "", "arg2Type": "", "line": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

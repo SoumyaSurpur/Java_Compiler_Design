@@ -1,0 +1,41 @@
+================================================================================
+                 PHASE 5: IR OPTIMIZATION REPORT                                
+      Techniques: Constant Folding, Constant Propagation, Copy Propagation,     
+                  Common Subexpression Elimination & Dead Code Elimination      
+================================================================================
+
+1. SUMMARY METRICS:
+--------------------------------------------------------------------------------
+  Initial IR Instructions     : 24
+  Optimized IR Instructions   : 19
+  Instructions Eliminated     : 5
+  Code Size Reduction         : 20.8%
+  Total Optimization Passes   : 2
+
+2. TRANSFORMATION BREAKDOWN:
+--------------------------------------------------------------------------------
+  Constant Folding Operations : 3
+  Constant Value Propagations : 5
+  Copy Propagations           : 0
+  Common Subexpressions Elim  : 0
+  Dead Branches Eliminated    : 1
+  Unreachable Code Eliminated : 0
+  Dead Store Temporaries Freed: 3
+  Unreferenced Labels Pruned  : 1
+
+3. DETAILED TRANSFORMATION LOG:
+--------------------------------------------------------------------------------
+  [Pass 1][Constant Prop] Substituted age = 21 in instruction t0
+  [Pass 1][Constant Fold] t0 = 21 [op] 18  -->  1
+  [Pass 1][Constant Prop] Substituted score = 78 in instruction t1
+  [Pass 1][Constant Fold] t1 = 78 [op] 50  -->  1
+  [Pass 1][Constant Prop] Substituted t0 = 1 in instruction t2
+  [Pass 1][Constant Prop] Substituted t1 = 1 in instruction t2
+  [Pass 1][Constant Fold] t2 = 1 [bool-op] 1  -->  1
+  [Pass 1][Constant Prop] Substituted t2 = 1 in instruction L0
+  [Pass 1][Dead Branch] Eliminated always-true fallthrough 'iffalse 1 goto L0'
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t0 = 1
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t1 = 1
+  [Pass 1][Dead Store] Eliminated unused temporary assignment: t2 = 1
+
+================================================================================

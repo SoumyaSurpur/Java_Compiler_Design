@@ -1,0 +1,12 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class Modulus
+
+  .method Modulus.main : (String[] args) -> void
+    a = 100
+    b = 7
+    rem = 2
+    println 2
+    return
+  .end method
+.end class

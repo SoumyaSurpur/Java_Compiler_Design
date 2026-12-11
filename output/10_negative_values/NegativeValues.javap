@@ -1,0 +1,94 @@
+Classfile /C:/Users/surpu/.gemini/antigravity/brain/69f703fb-13c6-4676-b417-320e872f619c/scratch/CS-Compiler-Mini-JVM-Control-Flow-Samples/CS-Compiler-Mini-JVM-Extended/output/10_negative_values/NegativeValues.class
+  Last modified 11-Dec-2026; size 438 bytes
+  SHA-256 checksum 1628dbdab3a913b4d8556101b912239434340d4bc6a18c20f0805c58b6882a90
+public class NegativeValues
+  minor version: 0
+  major version: 52
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // NegativeValues
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 0
+Constant pool:
+   #1 = Utf8               NegativeValues
+   #2 = Class              #1             // NegativeValues
+   #3 = Utf8               java/lang/Object
+   #4 = Class              #3             // java/lang/Object
+   #5 = Utf8               main
+   #6 = Utf8               ([Ljava/lang/String;)V
+   #7 = Utf8               java/lang/System
+   #8 = Class              #7             // java/lang/System
+   #9 = Utf8               out
+  #10 = Utf8               Ljava/io/PrintStream;
+  #11 = NameAndType        #9:#10         // out:Ljava/io/PrintStream;
+  #12 = Fieldref           #8.#11         // java/lang/System.out:Ljava/io/PrintStream;
+  #13 = Utf8               java/io/PrintStream
+  #14 = Class              #13            // java/io/PrintStream
+  #15 = Utf8               println
+  #16 = Utf8               (I)V
+  #17 = NameAndType        #15:#16        // println:(I)V
+  #18 = Methodref          #14.#17        // java/io/PrintStream.println:(I)V
+  #19 = Utf8               java/lang/Throwable
+  #20 = Class              #19            // java/lang/Throwable
+  #21 = Utf8               <init>
+  #22 = Utf8               ()V
+  #23 = NameAndType        #21:#22        // "<init>":()V
+  #24 = Methodref          #4.#23         // java/lang/Object."<init>":()V
+  #25 = Utf8               Code
+  #26 = Utf8               StackMapTable
+{
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=9, args_size=1
+         0: bipush        -15
+         2: istore_1
+         3: iconst_4
+         4: istore_2
+         5: bipush        -11
+         7: istore        8
+         9: bipush        -19
+        11: istore_3
+        12: bipush        -60
+        14: istore        5
+        16: bipush        -3
+        18: istore        6
+        20: bipush        -3
+        22: istore        7
+        24: bipush        11
+        26: istore        4
+        28: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        31: bipush        -11
+        33: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        36: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        39: bipush        -19
+        41: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        44: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        47: bipush        -60
+        49: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        52: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        55: bipush        -3
+        57: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        60: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        63: bipush        -3
+        65: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        68: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        71: bipush        11
+        73: invokevirtual #18                 // Method java/io/PrintStream.println:(I)V
+        76: return
+        77: athrow
+      StackMapTable: number_of_entries = 1
+        frame_type = 255 /* full_frame */
+          offset_delta = 77
+          locals = []
+          stack = [ class java/lang/Throwable ]
+
+  public NegativeValues();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+         4: return
+}

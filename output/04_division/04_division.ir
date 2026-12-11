@@ -1,0 +1,13 @@
+=== Intermediate Representation (Three-Address Code) ===
+
+.class Division
+
+  .method Division.main : (String[] args) -> void
+    a = 100
+    b = 7
+    t0 = a / b
+    quot = t0
+    println quot
+    return
+  .end method
+.end class

@@ -1,0 +1,217 @@
+Classfile /C:/Users/surpu/.gemini/antigravity/brain/69f703fb-13c6-4676-b417-320e872f619c/scratch/CS-Compiler-Mini-JVM-Control-Flow-Samples/CS-Compiler-Mini-JVM-Extended/output/21_mixed_control_flow/MixedControlFlow.class
+  Last modified 11-Dec-2026; size 880 bytes
+  SHA-256 checksum 81312d68c5bf0d03faf486b58d296f966bdf995e15a14419862ec877a22a0024
+public class MixedControlFlow
+  minor version: 0
+  major version: 52
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // MixedControlFlow
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 0
+Constant pool:
+   #1 = Utf8               MixedControlFlow
+   #2 = Class              #1             // MixedControlFlow
+   #3 = Utf8               java/lang/Object
+   #4 = Class              #3             // java/lang/Object
+   #5 = Utf8               main
+   #6 = Utf8               ([Ljava/lang/String;)V
+   #7 = Utf8               java/lang/System
+   #8 = Class              #7             // java/lang/System
+   #9 = Utf8               out
+  #10 = Utf8               Ljava/io/PrintStream;
+  #11 = NameAndType        #9:#10         // out:Ljava/io/PrintStream;
+  #12 = Fieldref           #8.#11         // java/lang/System.out:Ljava/io/PrintStream;
+  #13 = Utf8               POSITIVE
+  #14 = String             #13            // POSITIVE
+  #15 = Utf8               java/io/PrintStream
+  #16 = Class              #15            // java/io/PrintStream
+  #17 = Utf8               println
+  #18 = Utf8               (Ljava/lang/String;)V
+  #19 = NameAndType        #17:#18        // println:(Ljava/lang/String;)V
+  #20 = Methodref          #16.#19        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #21 = Utf8               ZERO OR NEGATIVE
+  #22 = String             #21            // ZERO OR NEGATIVE
+  #23 = Utf8               (I)V
+  #24 = NameAndType        #17:#23        // println:(I)V
+  #25 = Methodref          #16.#24        // java/io/PrintStream.println:(I)V
+  #26 = Utf8               FOR FINISHED
+  #27 = String             #26            // FOR FINISHED
+  #28 = Utf8               java/lang/Throwable
+  #29 = Class              #28            // java/lang/Throwable
+  #30 = Utf8               [Ljava/lang/String;
+  #31 = Class              #30            // "[Ljava/lang/String;"
+  #32 = Utf8               <init>
+  #33 = Utf8               ()V
+  #34 = NameAndType        #32:#33        // "<init>":()V
+  #35 = Methodref          #4.#34         // java/lang/Object."<init>":()V
+  #36 = Utf8               Code
+  #37 = Utf8               StackMapTable
+{
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=13, args_size=1
+         0: iconst_3
+         1: istore        12
+         3: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         6: ldc           #14                 // String POSITIVE
+         8: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        11: goto          22
+        14: nop
+        15: nop
+        16: nop
+        17: nop
+        18: nop
+        19: nop
+        20: nop
+        21: athrow
+        22: iconst_1
+        23: istore_1
+        24: iload_1
+        25: iconst_3
+        26: if_icmple     33
+        29: iconst_0
+        30: goto          34
+        33: iconst_1
+        34: istore        4
+        36: iload         4
+        38: ifeq          95
+        41: iload_1
+        42: iconst_2
+        43: if_icmpne     50
+        46: iconst_0
+        47: goto          51
+        50: iconst_1
+        51: istore        5
+        53: iload_1
+        54: iconst_0
+        55: if_icmpgt     62
+        58: iconst_0
+        59: goto          63
+        62: iconst_1
+        63: istore        6
+        65: iload         5
+        67: iload         6
+        69: iand
+        70: istore        7
+        72: iload         7
+        74: ifeq          84
+        77: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        80: iload_1
+        81: invokevirtual #25                 // Method java/io/PrintStream.println:(I)V
+        84: iload_1
+        85: iconst_1
+        86: iadd
+        87: istore        8
+        89: iload         8
+        91: istore_1
+        92: goto          24
+        95: iconst_1
+        96: istore_2
+        97: iload_2
+        98: iconst_3
+        99: if_icmple     106
+       102: iconst_0
+       103: goto          107
+       106: iconst_1
+       107: istore        9
+       109: iload         9
+       111: ifeq          160
+       114: iload_2
+       115: iconst_3
+       116: if_icmpeq     123
+       119: iconst_0
+       120: goto          124
+       123: iconst_1
+       124: istore        10
+       126: iload         10
+       128: ifeq          142
+       131: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       134: ldc           #27                 // String FOR FINISHED
+       136: invokevirtual #20                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       139: goto          149
+       142: getstatic     #12                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       145: iload_2
+       146: invokevirtual #25                 // Method java/io/PrintStream.println:(I)V
+       149: iload_2
+       150: iconst_1
+       151: iadd
+       152: istore        11
+       154: iload         11
+       156: istore_2
+       157: goto          97
+       160: return
+       161: athrow
+      StackMapTable: number_of_entries = 20
+        frame_type = 255 /* full_frame */
+          offset_delta = 14
+          locals = []
+          stack = [ class java/lang/Throwable ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 7
+          locals = [ class "[Ljava/lang/String;", top, top, top, top, top, top, top, top, top, top, top, int ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 1
+          locals = [ class "[Ljava/lang/String;", int, top, top, top, top, top, top, top, top, top, top, int ]
+          stack = []
+        frame_type = 8 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 15
+          locals = [ class "[Ljava/lang/String;", int, top, top, int, top, top, top, top, top, top, top, int ]
+          stack = []
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 10
+          locals = [ class "[Ljava/lang/String;", int, top, top, int, int, top, top, top, top, top, top, int ]
+          stack = []
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 20
+          locals = [ class "[Ljava/lang/String;", int, top, top, int, int, int, int, top, top, top, top, int ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 10
+          locals = [ class "[Ljava/lang/String;", int, top, top, int, top, top, top, top, top, top, top, int ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 1
+          locals = [ class "[Ljava/lang/String;", int, int, top, int, top, top, top, top, top, top, top, int ]
+          stack = []
+        frame_type = 8 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 15
+          locals = [ class "[Ljava/lang/String;", int, int, top, int, top, top, top, top, int, top, top, int ]
+          stack = []
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 17
+          locals = [ class "[Ljava/lang/String;", int, int, top, int, top, top, top, top, int, int, top, int ]
+          stack = []
+        frame_type = 6 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 10
+          locals = [ class "[Ljava/lang/String;", int, int, top, int, top, top, top, top, int, top, top, int ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 0
+          locals = []
+          stack = [ class java/lang/Throwable ]
+
+  public MixedControlFlow();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #35                 // Method java/lang/Object."<init>":()V
+         4: return
+}
