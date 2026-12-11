@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Java Compiler - Serial &amp; Parallel Execution</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Java Compiler</h1>
+  <p>Paste a Java program, then click a phase to see its output.</p>
+</header>
+
+<main>
+
+  <section class="editor">
+
+    <div class="bar">
+      <label for="sample">Load a sample:</label>
+      <select id="sample">
+        <option value="">(choose one)</option>
+      </select>
+      <label class="check">
+        <input type="checkbox" id="runJvm" checked>
+        Run on JVM
+      </label>
+    </div>
+
+    <textarea id="code" spellcheck="false" autocomplete="off" autocapitalize="off">public class MicroDemo {
+    public static void main(String[] args) {
+        int a = 5;
+        int b = 3;
+        int sum = a + b;
+        System.out.println(sum);
+    }
+}</textarea>
+
+    <div class="actions">
+      <span class="label">Selected program:</span>
+      <button type="button" id="runSelectedBtn">Run Selected Program</button>
+      <span class="label">Show output for:</span>
+      <button type="button" data-phase="1">1. Scanner</button>
+      <button type="button" data-phase="2">2. Parser</button>
+      <button type="button" data-phase="3">3. Semantic</button>
+      <button type="button" data-phase="4">4. TAC</button>
+      <button type="button" data-phase="5">5. Optimizer</button>
+      <button type="button" data-phase="6">6. Bytecode</button>
+      <button type="button" data-phase="7">7. Run</button>
+      <button type="button" data-phase="combined" class="combined">Combined (all phases)</button>
+    </div>
+
+    <p id="status" class="status">Ready.</p>
+
+  </section>
+
+  <section class="batch-panel" aria-labelledby="customParallelHeading">
+    <h2 id="customParallelHeading">Custom Parallel Execution</h2>
+    <p>Select exactly four Java programs to execute simultaneously (maximum four workers).</p>
+
+    <div id="customSampleList" class="custom-sample-list">
+      Loading Java programs...
+    </div>
+
+    <div class="actions batch-actions">
+      <span id="customSelectionCount" class="status">0 of 4 selected</span>
+      <button type="button" id="customParallelBtn" class="combined" disabled>
+        Run Selected 4 Programs in Parallel
+      </button>
+    </div>
+
+    <p id="customParallelStatus" class="status" aria-live="polite">
+      Select four programs to begin.
+    </p>
+
+    <div id="customParallelResults" class="custom-parallel-results"></div>
+  </section>
+
+
+  <section class="batch-panel" aria-labelledby="batchHeading">
+    <h2 id="batchHeading">Run all 21 sample programs</h2>
+    <p>Choose serial execution (one at a time) or parallel execution (using your existing worker script).</p>
+    <div class="actions batch-actions">
+      <button type="button" id="serialRunBtn">Serial Execution</button>
+      <button type="button" id="parallelRunBtn" class="combined">Parallel Execution</button>
+    </div>
+    <p id="batchStatus" class="status" aria-live="polite">Ready to run the sample suite.</p>
+  </section>
+
+  <section class="output batch-output">
+    <div class="out-head">
+      <strong id="batchOutTitle">Batch execution output</strong>
+      <button type="button" id="copyBatchBtn">Copy</button>
+    </div>
+    <pre id="batchOut">Choose Serial Execution or Parallel Execution to run all sample programs.</pre>
+  </section>
+
+  <section class="output">
+    <div class="out-head">
+      <strong id="outTitle">Output</strong>
+      <button type="button" id="copyBtn">Copy</button>
+    </div>
+    <pre id="out">Write a Java program on the left, then click one of the phase buttons.</pre>
+  </section>
+
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+
+/* Java Compiler - Light Theme */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1f2328;
+  font: 15px/1.5 system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+header {
+  padding: 22px 24px 0;
+}
+
+h1 {
+  margin: 0 0 2px;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+header p {
+  margin: 0;
+  font-size: 13.5px;
+  color: #59636e;
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  padding: 16px 24px 32px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Editor */
+
+.editor,
+.batch-panel,
+.output {
+  min-width: 0;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  font-size: 13.5px;
+}
+
+.bar select {
+  padding: 4px 6px;
+  border: 1px solid #d0d7de;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #1f2328;
+  font: inherit;
+  font-size: 13px;
+  max-width: 260px;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  color: #59636e;
+  cursor: pointer;
+}
+
+.check input {
+  accent-color: #0969da;
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  height: 330px;
+  padding: 10px 12px;
+  border: 1px solid #d0d7de;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #1f2328;
+  font: 13px/1.55 Consolas, "Courier New", monospace;
+  resize: vertical;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #0969da;
+}
+
+/* Buttons */
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.actions .label {
+  font-size: 13px;
+  color: #59636e;
+}
+
+button {
+  padding: 6px 10px;
+  border: 1px solid #d0d7de;
+  border-radius: 4px;
+  background: #f6f8fa;
+  color: #1f2328;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #eef1f4;
+}
+
+button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+button.combined {
+  border-color: #0969da;
+  background: #0969da;
+  color: #ffffff;
+}
+
+button.combined:hover:not(:disabled) {
+  background: #0757b8;
+}
+
+/* Status messages */
+
+.status {
+  margin: 10px 0 0;
+  min-height: 20px;
+  font-size: 13px;
+  color: #59636e;
+}
+
+.status.ok {
+  color: #1a7f37;
+}
+
+.status.error {
+  color: #cf222e;
+}
+
+/* Batch Execution Dashboard */
+
+.batch-panel {
+  padding: 16px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.batch-panel h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.batch-panel p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #59636e;
+}
+
+.batch-actions {
+  margin-top: 14px;
+  gap: 10px;
+}
+
+.batch-actions button {
+  min-width: 145px;
+  padding: 9px 14px;
+  font-weight: 600;
+}
+
+#serialRunBtn {
+  border-color: #0969da;
+  color: #0969da;
+  background: #ffffff;
+}
+
+#serialRunBtn:hover:not(:disabled) {
+  background: #ddf4ff;
+}
+
+#parallelRunBtn {
+  border-color: #0969da;
+  background: #0969da;
+  color: #ffffff;
+}
+
+#parallelRunBtn:hover:not(:disabled) {
+  background: #0757b8;
+}
+
+/* Output panels */
+
+.output {
+  min-width: 0;
+}
+
+.out-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.out-head strong {
+  font-size: 14px;
+}
+
+.out-head button {
+  padding: 3px 9px;
+  font-size: 12px;
+}
+
+pre {
+  margin: 0;
+  min-height: 440px;
+  max-height: 76vh;
+  padding: 12px 14px;
+  border: 1px solid #d0d7de;
+  border-radius: 4px;
+  background: #f6f8fa;
+  color: #1f2328;
+  font: 12px/1.55 Consolas, "Courier New", monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow: auto;
+}
+
+.batch-output pre {
+  min-height: 280px;
+  max-height: 500px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  header {
+    padding: 16px;
+  }
+
+  main {
+    padding: 12px 16px 24px;
+    gap: 16px;
+  }
+
+  textarea {
+    height: 280px;
+  }
+
+  .batch-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .batch-actions button {
+    width: 100%;
+  }
+
+  pre {
+    min-height: 300px;
+  }
+}

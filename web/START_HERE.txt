@@ -1,0 +1,62 @@
+CS COMPILER - WEB UI
+====================
+
+START HERE
+----------
+Double-click  start_web.bat  in this web folder.
+
+The script starts the local web server and opens:
+
+    http://127.0.0.1:8000
+
+Requirements
+------------
+1. Java JDK 11 or newer  (17+ recommended)
+   Check with:  java -version
+2. Python 3
+   Check with:  python --version
+
+What you can do
+---------------
+* Paste any Java program into the editor.
+* Choose one phase to see only that phase:
+      Scanner, Parser, Semantic, TAC (IR), Optimizer, Bytecode, Run
+* Choose "Combined (all phases)" to see the complete pipeline report.
+* Errors show the exact source line and the reason.
+
+The server writes all files to the project's output\ folder and also echoes
+the full compile log to this terminal window.
+
+Stopping the server
+-------------------
+Press Ctrl+C in the terminal window (or close the window).
+
+Troubleshooting
+---------------
+* "Python 3 was not found on PATH"
+      Install Python 3 and tick "Add Python to PATH" during setup.
+* "javacc.exe not found"
+      Run build.bat once in the project root folder.
+* "UnsupportedClassVersionError"
+      Your Java is too old. Install JDK 17 or newer.
+* Port 8000 already in use
+      Close the other server window, or run:
+          python web\server.py --port 8001
+      then open http://127.0.0.1:8001
+
+Manual start
+------------
+From the project root folder:
+
+    python web\server.py
+
+or, to start without opening a browser:
+
+    python web\server.py --no-browser
+
+Command-line compiler
+---------------------
+The web UI is optional. You can also run:
+
+    javacc.exe samples\01_hello_world.java
+    javacc.exe demo\MicroDemo.java
